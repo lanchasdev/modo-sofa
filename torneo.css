@@ -1,0 +1,53 @@
+.game-cover.cup-art{background:radial-gradient(circle at 5% 90%,#ff8650,transparent 55%),repeating-conic-gradient(from 6deg at 26% 50%,#ffffff10 0 8deg,transparent 8deg 16deg),linear-gradient(115deg,#db3671,#8423c8 65%,#402993);display:flex;align-items:center;justify-content:center;gap:6%;overflow:hidden;container-type:inline-size}
+.cup-art span{color:#ffeb74;font-size:39cqw;transform:rotate(-15deg);text-shadow:0 1.5cqw #ec6525,0 3cqw #401075}
+.cup-art b{font-size:15cqw;line-height:.89;letter-spacing:-.08em;transform:rotate(-6deg);font-weight:1000;text-shadow:0 1.5cqw #401075}
+#format{margin-bottom:8px}
+.cup-results{margin:1vh auto;display:grid;grid-template-columns:1.15fr 1fr;gap:18px;max-width:1060px}
+.cup-results>div{border:1px solid #ffffff25;background:linear-gradient(140deg,#212b3b,#101721);padding:clamp(14px,2vw,30px);border-radius:24px;min-width:0}
+.cup-results small,.cup-round,.cup-results li span,#cup-sec{color:var(--lime)}
+.cup-results h2{font-size:clamp(21px,2.4vw,36px);line-height:1.1;letter-spacing:-.045em;margin:8px 0 20px;overflow-wrap:anywhere}
+.cup-results p{font-size:14px;color:#c5ccda;margin:12px 0 0}
+.cup-results ol{list-style:none;padding:0;margin:0}
+.cup-results li{display:flex;align-items:center;gap:9px;padding:5px 8px;border-radius:12px;background:#ffffff09;margin-top:5px}
+.cup-results li:first-child{color:#ffdc75;background:#ffb74418}
+.cup-me{outline:2px solid var(--lime)}
+.cup-results li strong{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cup-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cup-cards button{display:flex;align-items:stretch;flex-direction:column;padding:4px;overflow:hidden;background:#0a101c;border:2px solid #485767;line-height:1.16;font-size:clamp(14px,1.3vw,20px)}
+.cup-cards button:disabled{opacity:1}
+.cup-cards img{width:100%;border-radius:9px}
+.cup-cards b{margin:10px 4px;flex:1}
+.cup-cards span{padding:7px;background:#ffffff18;border-radius:9px}
+.cup-cards button[aria-pressed=true]{border-color:var(--lime)}
+.cup-cards button[aria-pressed=true] span{background:var(--lime);color:#18210e}
+.cup-results.cup-final{display:block;max-width:620px}
+.cup-final>div{background:radial-gradient(ellipse at 100% 0,#824d18,transparent 60%),#211d25}
+.end-actions{margin:18px auto}
+@media(max-width:770px){.cup-results{grid-template-columns:100%;gap:10px}.cup-results h2{margin-bottom:10px}.cup-results li{font-size:14px;gap:6px}.cup-results p{font-size:13px}}
+.game-cover.set-art{overflow:hidden;background:none}
+.game-cover.set-art img{width:100%;height:100%;display:block}
+.cup-cards.one-game{grid-template-columns:minmax(0,310px);justify-content:center}
+
+/* Votación. Reservar la imagen antes de cargarla evita que el voto se desplace. */
+.cup-results>.cup-vote{background:radial-gradient(ellipse at 98% 0,#45265f,transparent 58%),linear-gradient(145deg,#22293e,#101622)}
+.cup-vote small{letter-spacing:.04em;font-weight:750}
+#cup-sec{display:inline-block;min-width:2ch;text-align:center;font-variant-numeric:tabular-nums;background:#101521;border-radius:.28em;padding:.06em .14em}
+.cup-cards img{aspect-ratio:16/10;object-fit:contain;background:#0a101c}
+.cup-cards button{font-variant-numeric:tabular-nums;background:linear-gradient(#1e2638,#101522)}
+.cup-cards button[aria-pressed=true]{background:linear-gradient(#26382f,#182622);box-shadow:0 0 0 2px #ccfc6726}
+.cup-cards button:focus-visible{outline-offset:2px}
+.cup-cards button:disabled{cursor:default}
+@media(prefers-reduced-motion:no-preference){
+ .cup-cards button:enabled{transition:border-color .12s,transform .12s}
+ .cup-cards button:enabled span{transition:background-color .12s,color .12s}
+}
+/* En horizontal ambas tarjetas caben sin desplazar la clasificación encima. */
+@media(orientation:landscape) and (max-height:500px){
+ .cup-results>.cup-vote{padding:10px 12px}
+ .cup-vote small{font-size:12px}
+ .cup-vote h2{margin:0 0 8px;font-size:19px}
+ .cup-cards img{max-height:21dvh}
+ .cup-cards b{margin:4px 2px}
+ .cup-cards span{padding:4px}
+ .cup-vote p{margin:5px 0 0}
+}

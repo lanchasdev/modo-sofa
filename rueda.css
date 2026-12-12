@@ -1,0 +1,19 @@
+svg.rueda-eu {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1;
+  margin:auto;
+  user-select:none;
+  pointer-events:none;
+}
+.rueda-eu text {
+  font:700 33px Arial, sans-serif;
+  letter-spacing:-1px;
+  text-anchor:middle;
+  fill:#fffbea;
+  stroke:#150b0a;
+  stroke-width:2px;
+  paint-order:stroke;
+}
+.rueda-eu .reu-prize text{font:bold 72px Georgia,serif;letter-spacing:-3px;fill:#ffe9ad}

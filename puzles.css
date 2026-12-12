@@ -1,0 +1,595 @@
+/* El color de iluminación y el material de cada sala siguen al tablero. */
+body[data-game="2"]{--room:#1b3348;--ground:#080f1c;--display:ui-monospace,monospace}
+body[data-game="4"]{--room:#235278;--ground:#102036}
+body[data-game="7"]{--room:#713f39;--ground:#271820;--display:Georgia,serif}
+body[data-game="10"]{--room:#186469;--ground:#082331;--display:Georgia,serif}
+body[data-game="13"]{--room:#583264;--ground:#1e162e;--display:Georgia,serif}
+body[data-game="16"]{--room:#683140;--ground:#23141b;--display:Georgia,serif}
+body[data-game="19"]{--room:#57432b;--ground:#18140f;--display:Georgia,serif}
+body[data-game="22"]{--room:#283e50;--ground:#0e1020;--display:ui-monospace,monospace;--corner:5px}
+body[data-game="24"]{--room:#224365;--ground:#0a1c30}
+body[data-game="26"]{--room:#673050;--ground:#181426;--corner:8px}
+body[data-game="28"]{--room:#57236d;--ground:#160e29;--corner:24px}
+body[data-game="30"]{--room:#214f52;--ground:#0b1a26;--corner:7px;--display:ui-monospace,monospace}
+
+body[data-kind="2"]:has(.pz){
+ background:radial-gradient(ellipse at 50% 0,var(--room),transparent 74%),var(--ground);
+ background-attachment:fixed
+}
+body[data-kind="2"]:has(.pz) header{padding-block:7px}
+body[data-kind="2"] .gamehead{margin-bottom:6px}
+body[data-kind="2"] .pz{
+ --rim:color-mix(in srgb,var(--pza) 27%,transparent);
+ --keycap:color-mix(in srgb,var(--room) 64%,#171d26);
+ max-width:1100px;margin:auto;padding:clamp(10px,1.4vw,20px);line-height:1.24;
+ color:#fff;overflow-wrap:anywhere;border:1px solid var(--rim);border-radius:var(--corner,22px);
+ background:linear-gradient(145deg,#fff1,transparent 35%),linear-gradient(180deg,var(--room) -70%,var(--ground) 85%);
+ box-shadow:inset 0 1px #fff2,0 22px 65px #0003
+}
+body[data-kind="2"] .pzremote{max-width:680px;padding:10px}
+body[data-kind="2"] .pzhead{
+ display:flex;align-items:center;justify-content:space-between;gap:4px;
+ color:var(--pza);font-size:clamp(12px,1.3vw,19px);font-weight:750;font-variant-numeric:tabular-nums
+}
+body[data-kind="2"] .pzhead span:first-child{text-align:left}
+body[data-kind="2"] .pzhead span:nth-child(2){color:#fff;white-space:nowrap}
+body[data-kind="2"] .pzhead span:last-child{padding:4px 8px;border-radius:var(--corner,10px);background:#0004;min-width:4em;white-space:nowrap}
+body[data-kind="2"] .pzhead .pzurgent{color:#ffb1a4}
+body[data-kind="2"] .pzbar{margin:8px auto;height:4px;border-radius:6px;background:#fff2;overflow:hidden}
+body[data-kind="2"] .pzbar i{display:block;height:100%;background:linear-gradient(90deg,var(--rim),var(--pza))}
+body[data-kind="2"] .pzhead:has(.pzurgent)+.pzbar i{background:#ff9482}
+body[data-kind="2"] .pzboard{width:100%;max-height:43dvh;display:block;margin:6px auto;border-radius:var(--corner,14px)}
+body[data-kind="2"] .pzremote .pzboard{max-height:29dvh}
+body[data-kind="2"] .pzquestion{
+ font-family:var(--display,system-ui,sans-serif);font-size:clamp(20px,2.4vw,36px);
+ font-weight:800;letter-spacing:-.02em;margin:8px auto;text-wrap:balance
+}
+body[data-kind="2"] .pzremote .pzquestion{font-size:clamp(18px,2vw,24px)}
+body[data-kind="2"] .pzsub{font-size:clamp(15px,1.4vw,22px);margin:7px auto;color:#ebeff7;max-width:48em;text-wrap:pretty}
+body[data-kind="2"] .pzremote .pzsub{font-size:15px}
+body[data-kind="2"] .pzclue,body[data-kind="2"] .pzresult,body[data-kind="2"] .pzlocked{
+ font-weight:730;background:var(--pza);color:#141b27;padding:10px;border-radius:var(--corner,12px);margin:9px auto;font-size:clamp(16px,1.6vw,24px)
+}
+body[data-kind="2"] .pzclue{font-size:16px;background:var(--keycap);border:1px dashed var(--pza);color:var(--pza)}
+body[data-kind="2"] .pzcards{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:5px;margin:6px auto}
+body[data-kind="2"] .pzticket{flex:1 1 175px;padding:7px 9px;background:#ffffff0e;border:1px solid #fff1;border-radius:var(--corner,10px);font-size:clamp(14px,1.32vw,21px)}
+body[data-kind="2"] .pzticket b{color:var(--pza)}
+body[data-kind="2"] .pzstatus{color:#d8dfe8;font-size:14px;margin-top:8px;font-variant-numeric:tabular-nums}
+body[data-kind="2"] .pzpad{
+ display:grid;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr));align-items:stretch;gap:8px;margin:8px auto
+}
+body[data-kind="2"] .pzpad button{
+ font:700 clamp(16px,1.4vw,20px)/1.18 system-ui;min-width:0;max-width:none;min-height:50px;
+ padding:8px 4px;white-space:normal;overflow-wrap:anywhere;touch-action:manipulation;
+ color:#fff;border:1px solid var(--rim);border-radius:var(--corner,13px);
+ background:linear-gradient(#fff1,transparent),var(--keycap);
+ box-shadow:0 3px #0006,inset 0 1px #ffffff18
+}
+body[data-kind="2"] .pzpad button.pzhigh{
+ color:#0e1e2d;border-color:#fff9;background:var(--pza);box-shadow:0 2px var(--rim),0 0 16px var(--rim)
+}
+body[data-kind="2"] .pzpad button:active{transform:translateY(2px);box-shadow:none}
+body[data-kind="2"] .pzpad button:focus-visible{outline:3px solid white;outline-offset:2px}
+body[data-kind="2"] .pzpad button:disabled{opacity:1;color:#c0c6d0;background:#ffffff0b;box-shadow:none;cursor:default;border:1px dashed #fff3}
+body[data-kind="2"] .pzconfirm{margin:11px 0 0}
+body[data-kind="2"] .pzconfirm button:disabled{background:var(--ground)}
+body[data-kind="2"] .pzpick,body[data-kind="2"] .pzextra{--cols:2}
+body[data-game="2"] .pzpick,body[data-game="4"] .pzextra,body[data-game="26"] [data-phase="vote"] .pzpick{--cols:4}
+body[data-game="13"] .pzpick,body[data-game="16"] [data-phase="play"] :is(.pzpick,.pzextra),body[data-game="24"] .pzpick,body[data-game="30"] .pzpick{--cols:3}
+body[data-game="16"] .pzpad button{font-size:15px}
+body[data-game="19"] .pzpad:has(strong){--cols:3;align-items:center}
+body[data-game="26"] [data-phase="play"] :is(.pzpick,.pzextra){--cols:1}
+body[data-game="26"] [data-phase="play"] .pzpad button{min-height:45px;padding:6px}
+body[data-game="28"] .pzpick{--cols:6;gap:5px}
+body[data-game="28"] .pzpick button:last-child{grid-column:span 2}
+body[data-game="30"] .pzmini{width:69px;height:44px;margin:auto;display:block}
+body[data-kind="2"] .pzpad[data-count="1"]{--cols:1}
+@media(max-width:540px){
+ body[data-kind="2"]:has(.pz){padding-inline:2vw}
+ body[data-kind="2"] .pzremote{padding:8px}
+ body[data-kind="2"] .pzticket{flex-basis:135px;padding:5px}
+ body[data-kind="2"] .pzremote .pzsub{font-size:14px}
+ body[data-kind="2"] .pzpad{gap:6px}
+ body[data-kind="2"] .pzpad button{min-height:48px}
+ body[data-game="16"] .pzpad button{font-size:14px}
+}
+@media(max-width:355px){
+ body[data-game="28"] .pzpick{--cols:5}
+ body[data-game="28"] .pzpick button:last-child{grid-column:2 / span 3}
+ body[data-game="16"] [data-phase="play"] :is(.pzpick,.pzextra){--cols:2}
+}
+@media(orientation:landscape) and (max-height:540px) and (min-width:620px){
+ body[data-kind="2"] .pzremote:has(.pzhand:not(:empty)){
+  max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start
+ }
+ body[data-kind="2"] .pzremote>:is(.pzhead,.pzbar,.pzstatus,.pzcards){grid-column:1/-1}
+ body[data-kind="2"] .pzremote .pzscene{position:sticky;top:5px}
+ body[data-kind="2"] .pzremote .pzboard{max-height:53dvh!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ body[data-kind="2"] .pzpad button.pzhigh,body[data-kind="2"] .pzlocked,body[data-kind="2"] .pzresult{animation:pzLight .23s ease-out}
+ @keyframes pzLight{from{filter:brightness(1.38);transform:scale(.97)}}
+}
+@media(prefers-reduced-motion:reduce){
+ body[data-kind="2"] .pz *{animation:none!important;transition:none!important}
+}
+body[data-game="4"] .pzextra[data-count="3"]{--cols:3}
+body[data-game="30"] .pzpick[data-count="2"]{--cols:2}
+body[data-game="26"] .pzremote[data-phase="play"] .pzscene .pzsub{min-height:2.5em}
+body[data-kind="2"] .pzmap{margin:auto}
+body[data-kind="2"] .pzmap .pzboard{max-height:none!important;margin:0}
+body[data-kind="2"] .pzspot{min-width:0;border-radius:10px}
+body[data-kind="2"] .pzspot:focus-visible{outline-offset:-4px}
+body[data-game="24"] .pzscene .pzcards b{font-variant-numeric:tabular-nums;min-width:1.55em}
+body[data-game="24"] .pzscene small{color:inherit;letter-spacing:0}
+@media(max-width:365px){
+ body[data-game="24"] .pzscene .pzcards{gap:2px}
+ body[data-game="24"] .pzscene .pzcards b{font-size:19px!important}
+}
+@keyframes pzShimmer{to{opacity:.28}}
+@keyframes pzDrift{to{transform:translateX(32px)}}
+@keyframes pzRail{from{transform:translateX(-356px)}to{transform:translateX(660px)}}
+@media(prefers-reduced-motion:no-preference){
+body[data-kind="2"] .pz .pzshimmer{animation:pzShimmer 1.8s ease-in-out infinite alternate}
+body[data-kind="2"] .pz .pzdrift{animation:pzDrift 8s linear infinite alternate}
+body[data-kind="2"] .pz .pzrail{animation:pzRail 13s linear -6s infinite}
+}
+/* En tele, reservar espacio para la clasificación y las respuestas largas. */
+@media(min-width:900px){
+ body[data-kind="2"] .tv [data-phase="result"] .pzboard{max-height:31dvh}
+ body[data-kind="2"] .tv .pz:has(.pzticket:nth-child(6)) .pzboard{max-height:33dvh}
+ body[data-kind="2"] .tv [data-phase="result"]:has(.pzticket:nth-child(6)) .pzboard{max-height:24dvh}
+ body[data-kind="2"] .tv .pz:has(.pzticket:nth-child(6)) .pzticket{flex-basis:15%;padding:5px}
+ body[data-game="26"] .tv .pz:has(.pzticket) .pzboard{max-height:21dvh}
+ body[data-game="26"] .tv .pzscene .pzticket{flex-basis:19%!important}
+}
+
+
+body[data-game="7"] .pzpick{--cols:4}
+body[data-game="7"] .pzpick button:not(.pzhigh){border-bottom:4px solid var(--stall,#65e5b3)}
+body[data-game="7"] .pzpick button:nth-child(2){--stall:#ffc250}
+body[data-game="7"] .pzpick button:nth-child(3){--stall:#7fcaff}
+body[data-game="7"] .pzpick button:nth-child(4){--stall:#ff8aaa}
+body[data-game="7"] .marketZoom{margin:5px auto;background:#190f18;border-radius:12px;max-width:570px}
+body[data-game="7"] .marketZoom .pzboard{max-height:10dvh!important}
+body[data-game="7"] .marketBlind{visibility:hidden}
+body[data-game="7"] .tv [data-phase="result"] .pzscene>.pzboard{max-height:23dvh}
+body[data-game="7"] .marketWin,body[data-game="10"] .tideWin{color:#8df9c0}
+body[data-game="7"] .marketMiss,body[data-game="10"] .tideMiss{color:#ffac94}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="7"] .marketBlind{transform-box:fill-box;transform-origin:center top;animation:marketSwap .55s ease-out}
+ body[data-game="7"] .marketFind{animation:pzShimmer .65s infinite alternate}
+ body[data-game="7"] .marketZoom{animation:pzLight .35s ease-out}
+ body[data-game="7"] [data-phase="study"] .marketBlind{animation:marketSwap .3s ease-in reverse both}
+ body[data-game="7"] .marketMiss,body[data-game="10"] .tideMiss{display:inline-block;animation:missWobble .32s ease-out}
+ @keyframes missWobble{25%,75%{transform:translateX(-4px)}50%{transform:translateX(4px)}}
+ @keyframes marketSwap{0%,30%{visibility:visible;transform:scaleY(1)}100%{visibility:visible;transform:scaleY(0)}}
+}
+body[data-game="10"] .tideFood{position:relative;overflow:hidden;padding:5px;border-radius:20px;background:#041e2c;border:1px solid #6bdad7;color:#fff4bb;font-variant-numeric:tabular-nums}
+body[data-game="10"] .tideFood span{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#176764,#248172);transition:width .6s}
+body[data-game="10"] .tideFood b{position:relative}
+body[data-game="10"] .pzremote .pzclue{background:#ffedc7;color:#442f20;border:2px dashed #ce935a}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="10"] .tideBoat{animation:tideRock 2.4s ease-in-out infinite alternate}
+ body[data-game="10"] .tideWake{transform-box:fill-box;transform-origin:center;animation:tideRoll 3.5s ease-out infinite}
+ @keyframes tideRock{from{transform:translateY(-3px) rotate(-6deg)}to{transform:translateY(3px) rotate(6deg)}}
+ @keyframes tideRoll{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.13,1.27)}}
+}
+
+
+
+body[data-game="19"]{--room:#17514b;--ground:#07161b}
+body[data-game="19"] .pz{border-color:#b69059;background:linear-gradient(125deg,#b9894222,transparent 45%),linear-gradient(#12383a,#0a1720)}
+body[data-game="19"] .pzquestion{color:#ffe7b0;text-shadow:0 2px 3px #000}
+body[data-game="19"] .pzpad:has(strong){grid-template-columns:1fr .83fr 1fr}
+body[data-game="19"] .pzpad strong{color:#ffe4ad;font-family:Georgia,serif}
+body[data-game="19"] .pzpad:has(strong) button{font-size:clamp(14px,4vw,18px);background:linear-gradient(#235457,#102930);border-color:#c99959}
+body[data-game="19"] .pzclue{background:#422b1f;color:#ffe1a0}
+body[data-game="19"] [data-phase="retry"] .pzscene .pzsub{color:#ffad98;font-weight:bold}
+body[data-game="19"] .pzresult{background:#82f4cd;box-shadow:0 0 26px #8fffd43f}
+
+/* El crítico infiltrado · carta ilustrada */
+body[data-game="16"] .pz{--room:#692036;--ground:#251126;--keycap:#592637;border:3px double #dca76588}
+body[data-game="16"] .pzquestion{color:#ffe7b0;font-style:italic}
+body[data-game="16"] .pzclue{background:linear-gradient(110deg,#ffdfa5,#fff0cf,#f2c084);border:3px double #89542c;color:#57162f;font-family:Georgia,serif;font-size:17px;padding:7px}
+body[data-game="16"] [data-phase="play"] :is(.pzpick,.pzextra){--cols:3}
+body[data-game="16"] [data-phase="play"] :is(.pzpick,.pzextra) button{padding:4px 1px;font-size:clamp(13px,3.55vw,16px)}
+body[data-game="16"] [data-phase="play"] :is(.pzpick,.pzextra) button::before,body[data-game="16"] [data-course]{content:"";display:block;width:clamp(32px,4.4dvh,42px);aspect-ratio:1;margin:auto;background-size:contain;background-repeat:no-repeat;filter:drop-shadow(0 3px 1px #230e2477);pointer-events:none}
+body[data-game="16"] .pzhand .pzsub{color:#ffcd88;font:italic 700 16px Georgia,serif}
+body[data-game="16"] .pzhand .pzsub::before,body[data-game="16"] .pzhand .pzsub::after{content:"";display:inline-block;width:17%;margin:0 12px 4px;height:1px;background:#d69e58}
+body[data-game="16"] .banquet{position:relative;margin:auto;max-width:1000px}
+body[data-game="16"] .banquet [data-course]{position:absolute;top:31%;left:30%;width:18%;background-color:#ffe6b4;border:3px double #bd7844;border-radius:50%;padding:1.6%;background-origin:content-box}
+body[data-game="16"] .banquet [data-course]+[data-course]{left:52%}
+body[data-game="16"] .orders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+body[data-game="16"] .order{border:1px solid #ca9357;border-radius:12px;padding:4px;background:linear-gradient(120deg,#66243b,#33152b);font-size:13px}
+body[data-game="16"] .order b{display:block;color:#ffda96;font-size:15px}
+body[data-game="16"] .order.chosen{box-shadow:inset 0 0 0 2px #fff3ad;background:#85304b}
+body[data-game="16"] .order.masked{background:#ffde9e;color:#401326}
+body[data-game="16"] .order.masked b{color:#761432}
+body[data-game="16"] .courses{display:flex;justify-content:center;gap:12px}
+body[data-game="16"] .courses [data-course]{margin:0}
+body[data-game="16"] .verdict{font:bold 18px Georgia,serif;padding:6px;border-radius:10px;margin-bottom:8px;color:#271733;background:#80e7c1}
+body[data-game="16"] .verdict.miss{background:#ff957f}
+@media(min-width:900px){
+ body[data-game="16"] .tv .orders{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ body[data-game="16"] .tv .orders:has(.order:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+ body[data-game="16"] .tv .order{font-size:17px;padding:7px}
+ body[data-game="16"] .tv .order b{font-size:20px}
+ body[data-game="16"] .tv [data-phase="vote"] .courses [data-course]{width:min(9dvh,88px)}
+ body[data-game="16"] .tv [data-phase="result"] .courses{float:left;gap:3px}
+ body[data-game="16"] .tv [data-phase="result"] .order{font-size:15px}
+}
+@media(max-width:600px){
+ body[data-game="16"] .pzremote [data-course]:is(.courses *){width:24px}
+ body[data-game="16"] .pzremote .pzscene:has(.order:nth-child(7)) .courses{display:none}
+ body[data-game="16"] .pzremote .pzscene:has(.order:nth-child(7)) .order{padding:3px;font-size:12px}
+ body[data-game="16"] .pzremote .pzscene:has(.order:nth-child(7)) .order b{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="16"] .banquet [data-course],body[data-game="16"] .order,body[data-game="16"] .verdict{animation:pzLight .24s ease-out}
+}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="0"]::before,body[data-game="16"] [data-course="0"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23257953%22 d=%22M7 39Q-2 17 15 18Q12 2 28 11Q43-4 44 14Q67 9 55 35Z%22/%3E%3Cpath fill=%22%23a5da4d%22 d=%22M9 35Q2 21 20 24Q7 6 27 16L36 31Q39 9 57 19L46 37Z%22/%3E%3Ccircle cx=%2218%22 cy=%2227%22 r=%228%22 fill=%22%23ec4140%22/%3E%3Ccircle cx=%2242%22 cy=%2221%22 r=%227%22 fill=%22%23ff6743%22/%3E%3Cpath fill=%22%23f3fdcf%22 d=%22m25 23 9-5 5 10-10 5zm21 4 7-5 4 6-8 5z%22/%3E%3Cpath fill=%22%23459fb0%22 d=%22M4 31H60Q57 57 32 57T4 31%22/%3E%3Cpath fill=%22%23a4edf1%22 d=%22M4 32H60V37H4ZM12 41Q26 57 44 50Q26 62 12 41%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="1"]::before,body[data-game="16"] [data-course="1"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect x=%227%22 y=%2223%22 width=%2249%22 height=%2228%22 rx=%2214%22 fill=%22%23fff5db%22/%3E%3Cpath fill=%22%23ffcaa3%22 d=%22M2 32Q8 3 44 12Q58 13 62 34L43 31H20Z%22/%3E%3Cpath fill=%22%23ff704e%22 d=%22M2 32Q6 16 21 13L9 31ZM13 30L26 12H38L23 29ZM29 29L43 12L53 17L41 29ZM46 30L56 20L62 34Z%22/%3E%3Cpath fill=%22%23163638%22 d=%22M27 11H39L36 31V51H24V31Z%22/%3E%3Cpath fill=%22%23567572%22 d=%22M28 12H32L28 30V48H26V29Z%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="2"]::before,body[data-game="16"] [data-course="2"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath stroke=%22%23ffb02e%22 stroke-width=%227%22 fill=%22none%22 d=%22M22 37 8 12M31 36 28 6M44 37 54 9%22/%3E%3Cpath stroke=%22%23ffe569%22 stroke-width=%227%22 fill=%22none%22 d=%22M19 36 17 7M33 35 40 4M45 42 60 17%22/%3E%3Cpath fill=%22%23e23333%22 d=%22M5 24Q32 37 59 24L52 58H12Z%22/%3E%3Cpath fill=%22%23ff6353%22 d=%22M5 24L16 28L22 58H12Z%22/%3E%3Cpath fill=%22%23ffe371%22 d=%22M32 32L35 40L44 40L37 46L40 54L32 49L24 54L27 46L20 40L29 40Z%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="3"]::before,body[data-game="16"] [data-course="3"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath d=%22M19 17Q12 14 19 6M32 16Q25 12 32 2M45 17Q38 12 45 7%22 fill=%22none%22 stroke=%22%23fff4dd%22 stroke-width=%223%22/%3E%3Cpath fill=%22%23fff0d6%22 d=%22M2 28H62Q59 55 32 55T2 28%22/%3E%3Cpath fill=%22%2349b4b1%22 d=%22M3 32H61L58 41H6Z%22/%3E%3Cellipse cx=%2232%22 cy=%2227%22 rx=%2230%22 ry=%2210%22 fill=%22%23fff0d6%22/%3E%3Cellipse cx=%2232%22 cy=%2227%22 rx=%2226%22 ry=%228%22 fill=%22%23ed6638%22/%3E%3Cellipse cx=%2232%22 cy=%2226%22 rx=%2216%22 ry=%224%22 fill=%22none%22 stroke=%22%23ffcc78%22 stroke-width=%222%22/%3E%3Cpath fill=%22%237ba72e%22 d=%22M31 28Q18 26 23 20L32 25Q36 18 42 22Z%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="4"]::before,body[data-game="16"] [data-course="4"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23ffc142%22 d=%22M5 30L43 8L59 24V52L5 56Z%22/%3E%3Cpath fill=%22%23fff092%22 d=%22M5 30L43 8Q55 10 59 24Z%22/%3E%3Cpath fill=%22%23f78e24%22 d=%22M5 50L59 44V52L5 56Z%22/%3E%3Cg fill=%22%23cc661b%22%3E%3Ccircle cx=%2218%22 cy=%2239%22 r=%225%22/%3E%3Ccircle cx=%2234%22 cy=%2219%22 r=%224%22/%3E%3Ccircle cx=%2245%22 cy=%2235%22 r=%227%22/%3E%3Ccircle cx=%2230%22 cy=%2245%22 r=%224%22/%3E%3C/g%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzpick button[data-v="5"]::before,body[data-game="16"] [data-course="5"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23e88e26%22 d=%22M2 45Q6 6 31 9Q56 9 62 45Z%22/%3E%3Cpath fill=%22%2372b43a%22 d=%22M2 42L7 22L17 23L23 13L32 18L40 13L44 22L55 19L61 43Z%22/%3E%3Cpath fill=%22%23eb4234%22 d=%22M9 34L14 23L22 29L28 19L37 24L50 21L59 40Z%22/%3E%3Cpath fill=%22%23ffd357%22 d=%22M3 50Q31-3 62 50Z%22/%3E%3Cpath fill=%22%23d78727%22 d=%22M14 43L20 35L23 40ZM36 35L39 30L42 34ZM40 44L47 39L52 44Z%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="0"]::before,body[data-game="16"] [data-course="6"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23c7213e%22 d=%22M7 36Q-5 10 22 17Q38 10 39 29Q15 63 7 36%22/%3E%3Cpath fill=%22%23ff4f53%22 d=%22M25 35Q20 11 43 21Q73 8 57 40Q41 71 25 35%22/%3E%3Cpath fill=%22%2381b947%22 d=%22M3 19L18 14L18 5L25 13L34 16L24 18L19 25L14 17ZM26 19L39 16L50 6L47 17L62 17L50 22L46 30L40 22Z%22/%3E%3Cpath d=%22M10 24L12 28M18 30L19 34M32 28L33 32M39 39L41 44M51 31L49 36%22 stroke=%22%23ffe393%22 stroke-width=%223%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="1"]::before,body[data-game="16"] [data-course="7"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23f7ad4f%22 d=%22M13 25L32 62L51 25Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23b75b2e%22 stroke-width=%222%22 d=%22M20 31L39 46M25 43L34 52M44 32L25 45M41 43L30 53%22/%3E%3Ccircle cx=%2224%22 cy=%2222%22 r=%2215%22 fill=%22%23ff8ead%22/%3E%3Ccircle cx=%2241%22 cy=%2222%22 r=%2214%22 fill=%22%2389daca%22/%3E%3Ccircle cx=%2233%22 cy=%2214%22 r=%2213%22 fill=%22%23ffedc7%22/%3E%3Ccircle cx=%2235%22 cy=%226%22 r=%225%22 fill=%22%23da2248%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="2"]::before,body[data-game="16"] [data-course="8"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2235%22 r=%2226%22 fill=%22%23b35927%22/%3E%3Ccircle cx=%2232%22 cy=%2230%22 r=%2226%22 fill=%22%23f5a141%22/%3E%3Cpath fill=%22%23ff83ad%22 d=%22M7 28Q16-7 46 10Q57 13 56 33Q52 47 43 43Q29 62 19 42Q5 43 7 28%22/%3E%3Ccircle cx=%2232%22 cy=%2229%22 r=%2210%22 fill=%22%2387392c%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%227%22 fill=%22%2347212a%22/%3E%3Cpath stroke=%22%23fff79f%22 stroke-width=%223%22 d=%22M17 25L13 30M29 12L36 14M49 22L43 19M31 43L37 46%22/%3E%3Cpath stroke=%22%237cf2de%22 stroke-width=%223%22 d=%22M15 36L20 39M47 29L49 36M17 19L23 16%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="3"]::before,body[data-game="16"] [data-course="9"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23ffdf96%22 d=%22M4 30L40 11L59 24V53L4 57Z%22/%3E%3Cpath fill=%22%23cd3951%22 d=%22M4 39L59 35V41L4 45Z%22/%3E%3Cpath fill=%22%23fff8d7%22 d=%22M4 30L40 11Q55 12 59 24V31L41 32Q35 47 30 33L4 36Z%22/%3E%3Ccircle cx=%2239%22 cy=%2214%22 r=%2210%22 fill=%22%23ed3650%22/%3E%3Cpath fill=%22%2365a530%22 d=%22M38 9L29 6L38 4L47 1L46 8Z%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="4"]::before,body[data-game="16"] [data-course="10"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%2321996c%22 d=%22M2 16H62Q62 55 32 55T2 16Z%22/%3E%3Cpath fill=%22%23daff9a%22 d=%22M3 16H61Q58 50 32 50T3 16%22/%3E%3Cpath fill=%22%23ff465a%22 d=%22M5 16H59Q53 44 32 44T5 16%22/%3E%3Cpath stroke=%22%234b2432%22 stroke-width=%224%22 stroke-linecap=%22round%22 d=%22M16 23L19 26M31 27L31 31M47 23L44 27%22/%3E%3C/svg%3E")}
+body[data-game="16"] [data-phase="play"] .pzextra button[data-v="5"]::before,body[data-game="16"] [data-course="11"]{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http%3A//www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath d=%22M17 15Q10 10 18 4M32 15Q25 10 33 2M44 15Q39 10 45 6%22 fill=%22none%22 stroke=%22%23fff4dd%22 stroke-width=%223%22/%3E%3Cellipse cx=%2230%22 cy=%2251%22 rx=%2230%22 ry=%227%22 fill=%22%23edc16e%22/%3E%3Ccircle cx=%2251%22 cy=%2234%22 r=%229%22 stroke=%22%23fff0d2%22 fill=%22none%22 stroke-width=%225%22/%3E%3Cpath fill=%22%23fff0d2%22 d=%22M6 24H51Q50 52 28 52T6 24%22/%3E%3Cellipse cx=%2228%22 cy=%2224%22 rx=%2223%22 ry=%228%22 fill=%22%23ffda94%22/%3E%3Cellipse cx=%2228%22 cy=%2224%22 rx=%2220%22 ry=%226%22 fill=%22%23623325%22/%3E%3Cpath fill=%22%23fff1d2%22 d=%22M17 23Q20 19 28 22Q39 17 40 23L28 28Z%22/%3E%3C/svg%3E")}
+
+body[data-game="13"]{--room:#492069;--ground:#120e2a;--display:system-ui,sans-serif}
+body[data-game="13"] .pz .pzbar i{background:linear-gradient(90deg,#78f8ea,#ff78b6,#ffcd76)}
+body[data-game="13"] .pz .pzboard{box-shadow:0 0 0 1px #ffcded45,0 6px 16px #0f042e80}
+body[data-game="13"] .pz .pzquestion{color:#fff2db;letter-spacing:-.025em}
+body[data-game="13"] .pz .tapeKeys:has(button:nth-child(2)),
+body[data-game="13"] .pz .pzpick[data-count="2"]{--cols:2}
+body[data-game="13"] .pz .tapeKeys button:not(.pzhigh){color:#ffe0a2;background:#2c1c42;border:1px solid #ffc77780}
+body[data-game="13"] .pz .pzpick button{border-top:3px solid #ff98c2;background:linear-gradient(#70478b,#3e275d);box-shadow:0 4px #0d081e}
+body[data-game="13"] .pz .pzpick button.pzhigh,body[data-game="13"] .pz .pzconfirm button.pzhigh{border-color:white;background:#7ff3de;color:#1a1034}
+body[data-game="13"] .pz .tapeKeys button.pzhigh{background:#ffcf80;color:#1a1034}
+
+body[data-game="22"]{--room:#372051;--ground:#100d29}
+body[data-game="22"] .pz{background:linear-gradient(140deg,#382467,#120d2d 68%);border-color:#9868de}
+body[data-game="22"] .pzhead,body[data-game="22"] .pzboard{font-family:ui-monospace,monospace}
+body[data-game="22"] .pzbar i{background:linear-gradient(90deg,#ff70be,#75faff,#baff65)}
+body[data-game="22"] .pzpick button,body[data-game="22"] .arcadeMenu span{
+ border:2px solid var(--key);border-radius:8px;color:#fff;background:linear-gradient(#fff1,transparent),#211b45;
+ box-shadow:inset 0 -4px #0f0527,0 3px var(--key);font-weight:750
+}
+body[data-game="22"] :is(.pzpick,.arcadeMenu)>:nth-child(1){--key:#ff74ac}
+body[data-game="22"] :is(.pzpick,.arcadeMenu)>:nth-child(2){--key:#63e4ff}
+body[data-game="22"] :is(.pzpick,.arcadeMenu)>:nth-child(3){--key:#ffe37d}
+body[data-game="22"] :is(.pzpick,.arcadeMenu)>:nth-child(4){--key:#b2ff8a}
+body[data-game="22"] .pzpick{gap:12px;margin:14px auto}
+body[data-game="22"] .pzpick button{min-height:60px}
+body[data-game="22"] .pzpick button:active{background:var(--key);color:#110e29;transform:translateY(3px)}
+body[data-game="22"] .arcadeMenu{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px auto;font-size:clamp(14px,1.6vw,23px)}
+body[data-game="22"] .arcadeMenu span{padding:7px 2px}
+
+
+body[data-game="28"] .dialTouch{position:relative;width:min(100%,54dvh);margin:auto}
+body[data-game="28"] .dialTouch .pzboard{max-height:none!important;margin:0}
+body[data-game="28"] .dialTap{position:absolute;width:10.6%;height:20%;transform:translate(-50%,-50%);padding:0;border:none;border-radius:50%;background:transparent;box-shadow:none;touch-action:manipulation}
+body[data-game="28"] .dialTap:focus-visible{outline:3px solid white}
+body[data-game="28"] .pzpick button{border-color:color-mix(in srgb,#ff83b3,#7cfff6 var(--dial,0%))}
+body[data-game="28"] .pzpick button:nth-child(n+4){--dial:40%}
+body[data-game="28"] .pzpick button:nth-child(n+8){--dial:95%}
+body[data-game="28"] .pzpick .pzhigh{background:#ffefb0;box-shadow:0 0 16px #fa77b877}
+body[data-game="28"] .pzquestion{text-shadow:0 2px 8px #f563cd66}
+body[data-game="30"] .cargoTouch{width:min(100%,68dvh);position:relative;margin:auto}
+body[data-game="30"] .cargoTouch .pzboard{max-height:none!important;margin:0}
+body[data-game="30"] .cargoTap{position:absolute;width:20.6%;height:36%;padding:0;box-shadow:none;background:transparent;border:0;touch-action:manipulation}
+body[data-game="30"] .cargoTap:focus-visible{outline:3px solid white}
+body[data-game="30"] .pzpick .pzmini{width:100%;height:50px}
+body[data-game="30"] .pzpick button{padding:5px 3px}
+body[data-game="30"] .pzclue{border-style:solid;border-left:6px solid currentColor}
+body[data-game="30"] .pzhead{font-family:ui-monospace,monospace}
+/* Observatorio de la verbena */
+body[data-game="24"] .wxWinds{display:flex;justify-content:center;gap:clamp(2px,.55vw,8px);margin:8px auto 4px;max-width:100%}
+body[data-game="24"] .wxWinds b{display:grid;place-items:center;flex:0 1 3.2em;min-width:0;background:#163653;border:1px solid #6ac2da85;border-radius:9px;color:#b1f8ff;font:800 clamp(15px,2.4vw,27px)/1.08 system-ui;padding:3px 0 5px}
+body[data-game="24"] .wxWinds small{font:700 .65em/1.1 system-ui;letter-spacing:0}
+body[data-game="24"] .wxWinds .wxWait{border-style:dashed;color:#a6c1dc;background:#06182f}
+body[data-game="24"] .wxWinds .wxMe{border-color:#f7d988;color:#ffdd85}
+body[data-game="24"] .wxWinds .wxNow{background:#ffdf89;color:#0b2643;box-shadow:0 0 15px #ffd07855}
+body[data-game="24"] .pzremote .pzscene .pzsub{font-size:clamp(12px,3.7vw,15px);margin:6px 0}
+body[data-game="24"] .pzremote .pzclue{padding:7px;margin:6px 0;border-style:solid}
+body[data-game="24"] .pzremote .pzspot:active{box-shadow:inset 0 0 0 3px #ffe386!important}
+body[data-game="24"] .pz[data-phase="result"]:has(.wxNow) .pzresult{background:#b4edff}
+@media(max-width:365px){
+ body[data-game="24"] .wxWinds b{font-size:13px}
+}
+
+/* Doblaje de saldo · tinta y trama de imprenta */
+body[data-game="26"] .pz{background:radial-gradient(#fff1 1px,transparent 1.5px) 0 0/7px 7px,linear-gradient(145deg,#58264d,#21142c 78%)}
+body[data-game="26"] .pzquestion{color:#ffd75a;text-transform:uppercase;font-weight:950;font-style:italic;text-shadow:3px 4px #160e24}
+body[data-game="26"] .dubQuote{position:relative;background:#fff6d8;color:#281932;border:3px solid #281932;border-radius:20px;box-shadow:3px 4px #160e24;padding:8px 12px;font-weight:800;font-size:clamp(17px,2.4vw,36px);margin:7px auto 12px}
+body[data-game="26"] .pzremote[data-phase="play"] .dubQuote{min-height:3.6em;display:grid;place-items:center;padding:4px 10px;font-size:16px}
+body[data-game="26"] .dubQuote:before{content:"";position:absolute;top:-8px;right:13%;width:14px;height:14px;background:#fff6d8;transform:rotate(45deg);border:solid #281932;border-width:3px 0 0 3px}
+body[data-game="26"] .dubStage{display:flex;align-items:center;gap:8px}
+body[data-game="26"] .dubStage .pzboard{width:20%;max-height:17dvh;flex:none;margin:0}
+body[data-game="26"] .dubStage .dubQuote{flex:1}
+body[data-game="26"] .dubStage .dubQuote:before{left:-9px;top:45%;transform:rotate(-45deg)}
+body[data-game="26"] .dubList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;text-align:left;font-size:clamp(15px,min(1.38vw,2.35vh),24px);font-weight:620}
+body[data-game="26"] .dubList>div{background:#180f24;padding:6px;border-radius:6px}
+body[data-game="26"] .dubList .dubOn{background:#ffde76;color:#281932}
+body[data-game="26"] .dubList .dubWin{background:#6ee6cb;color:#281932}
+body[data-game="26"] .pzscene :is(.dubList,.dubQuote) b{display:inline-block;background:#ff5276;color:#180f24;border-radius:50%;width:1.55em;line-height:1.55;text-align:center}
+body[data-game="26"] .pzremote[data-phase="vote"] .pzpick{--cols:1}
+body[data-game="26"] .pzremote[data-phase="vote"] .pzpick button{text-align:left;padding:6px 10px;font-size:15px;min-height:45px}
+body[data-game="26"] .pzpad button:not(:disabled){box-shadow:0 3px #160e24;border:2px solid #180f24;background:#633456}
+body[data-game="26"] .pzextra button:not(:disabled){background:#36476a}
+body[data-game="26"] .pzpad button.pzhigh:not(:disabled){background:#ffdc61;color:#180f24;box-shadow:0 3px #b36e29}
+body[data-game="26"] :is(.pzconfirm,.pzextra) button.pzhigh:not(:disabled){background:#6ce8cd;box-shadow:0 3px #277f82}
+body[data-game="26"] .pzpad button:not(:disabled):active{transform:translateY(3px);box-shadow:none}
+body[data-game="26"] .pzremote .pzconfirm{position:sticky;bottom:6px}
+@media(max-height:740px){
+ body[data-game="26"] .pzremote[data-phase="play"] .pzboard{max-height:15dvh}
+ body[data-game="26"] .pzremote .pzpad{margin:4px auto;gap:4px}
+}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="26"] .dubWin,body[data-game="26"] [data-phase="result"] .dubStage{animation:pzLight .35s ease-out}
+}
+body[data-game="30"] .cargoIcon{display:inline-block;width:46px;height:36px;vertical-align:middle;margin-right:6px}
+body[data-game="30"] .tv .cargoIcon{display:block;width:60px;height:44px;margin:0 auto 4px}
+body[data-game="28"] .dialTap{min-height:0;-webkit-tap-highlight-color:transparent;background:transparent!important}
+body[data-game="28"] .dialTap:active{box-shadow:0 0 12px #fff,inset 0 0 0 3px #fff}
+body[data-game="30"] .cargoTap{min-height:0;-webkit-tap-highlight-color:transparent}
+body[data-game="30"] .cargoTap:active{background:#ffde8e44!important}
+body[data-game="30"] [data-phase="result"]:has(.cargoMiss) .pzresult{background:#ffb5a3}
+
+
+
+.vaultCode{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:84dvh;margin:6px auto}
+.vaultCode span{padding:5px 0;border:1px solid #82f4cd66;border-radius:8px;color:#a3ffdd;background:#0a302e;font:bold clamp(12px,1.35vw,22px) Georgia,serif}
+body[data-game="19"] .pz:not(.pzremote)[data-phase="result"] .pzboard{max-height:35dvh}
+.vaultSeal{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+ .vaultSeal{animation:vaultPulse .65s ease-out}
+ .vaultCode span,.airStats b{animation:vaultRise .35s ease-out backwards}
+ .vaultRays{animation:vaultShine 5s linear}
+ body[data-game="19"] [data-phase="result"] .vaultRelic{animation:vaultPrize .6s .6s ease-out}
+ @keyframes vaultPulse{from{opacity:1}to{opacity:0;transform:scale(1.38)}}
+ @keyframes vaultRise{from{opacity:0;transform:translateY(7px)}}
+ @keyframes vaultShine{to{transform:rotate(80deg)}}
+ @keyframes vaultPrize{50%{transform:scale(1.32);filter:brightness(1.6)}}
+}
+
+/* Ni de coña · panel de embarque y recuento */
+body[data-game="4"] .airRoute{font:800 clamp(12px,1.1vw,17px)/1.3 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.13em;color:#ffda8b}
+body[data-game="4"] .airStats{display:flex;align-items:center;justify-content:center;gap:3%;font-size:clamp(14px,1.4vw,20px)}
+body[data-game="4"] .airStats b{font:900 1.25em ui-monospace,monospace;white-space:nowrap;color:#70f7cb}
+body[data-game="4"] .airStats b:last-child{color:#ff998c}
+body[data-game="4"] .airCountdown{color:#ffda8b;font-weight:800;font-size:clamp(18px,2vw,28px)}
+.airReceipt{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;margin:10px auto;background:#102840;border:1px dashed #77defb88;border-radius:12px;padding:8px 0;font-size:13px}
+.airReceipt b{display:block;color:#ffdc95;font:900 24px ui-monospace,monospace}
+.airReceipt strong{border-inline:1px dashed #77defb88;color:#70f7cb;font-size:15px}
+.airReceipt.airMiss strong{color:#ff998c}
+body[data-game="4"] .pzhand .pzsub{color:#99e3ff;font-weight:750}
+body[data-game="4"] .pzhand .pzpick+.pzsub{color:#ffda8b}
+body[data-game="4"] .pzremote .pzhand{display:flex;flex-direction:column}
+body[data-game="4"] .pzremote .pzhand>*{margin:4px 0}
+body[data-game="4"] .airUpgrade{order:1}
+body[data-game="4"] .pzconfirm{order:2}
+body[data-game="4"] .airUpgrade button{color:#ffdb91;border:1px dashed #ffdb9188;background:#412f26;font-size:14px}
+body[data-game="4"] .airUpgrade button.pzhigh,body[data-game="4"] .pzextra button.pzhigh{background:#ffdb91;color:#17233c}
+body[data-game="4"] .pzpick button.pzhigh{background:#70f7cb}
+body[data-game="4"] .pzpick button.pzhigh:first-child{background:#ff998c}
+body[data-game="4"] .pzremote .pzpad button{min-height:44px;padding:5px 2px}
+body[data-game="4"] .pzremote .pzboard{max-height:17dvh}
+body[data-game="4"] .pz:not(.pzremote)[data-phase="result"] .pzboard{max-height:32dvh}
+body[data-game="4"] .pz:not(.pzremote) .pzticket{flex-basis:15%;padding:4px;font-size:clamp(13px,1.1vw,17px)}
+@media(max-height:700px){
+ body[data-game="4"] .pzremote[data-phase="play"]:has(.pzpick) .airRoute{display:none}
+ body[data-game="4"] .pzremote[data-phase="play"]:has(.pzpick) .pzboard{max-height:9dvh}
+ body[data-game="4"] .pzremote .pzpad{gap:4px}
+}
+
+
+
+
+/* El crítico infiltrado · coartadas y apertura de reservas */
+body[data-game="16"] .mrInvitation,body[data-game="16"] .mrReveal{
+ margin:10px auto;padding:8px 14px;border:3px double #cb9153;border-radius:12px;
+ background:linear-gradient(112deg,#e8b476,#fff4d6 45%,#ffd692);color:#611532;
+ font:italic bold clamp(18px,2vw,29px) Georgia,serif
+}
+body[data-game="16"] .mrInvitation{width:fit-content;padding-inline:40px}
+body[data-game="16"] .mrReveal div{font:600 .78em system-ui;color:#64412d}
+body[data-game="16"] .mrPrompt,body[data-game="16"] .mrActions{font:700 15px Georgia,serif;color:#ffdd9e}
+body[data-game="16"] .mrStories{--cols:3}
+body[data-game="16"] .mrActions .pad{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:1fr}
+body[data-game="16"] .mrActions button{background:#842344;border:1px solid #ffc981}
+body[data-game="16"] .mrClaim{font:italic bold 1.08em Georgia,serif;color:#ffdfb4}
+body[data-game="16"] .masked .mrClaim{color:#761432}
+body[data-game="16"] .order em{display:inline-block;background:#ffdb91;color:#62142c;padding:1px 5px;border-radius:4px;font:700 .93em system-ui}
+body[data-game="16"] [data-phase="vote"] .order.mrDoubt{border-color:#ff9883;background-image:linear-gradient(125deg,#af264e77,transparent)}
+body[data-game="16"] .tv [data-phase="vote"] .orders:has(:nth-child(7)) .courses [data-course]{width:min(5dvh,52px)}
+body[data-game="16"] .tv [data-phase="result"] .pzticket{flex-basis:16%}
+body[data-game="16"] .pzremote .pzhand .pzsub{margin:4px auto}
+body[data-game="16"] .pzremote .pzpad{margin:5px 0;gap:5px}
+body[data-game="16"] .pzremote .pzpad button{min-height:44px;padding:4px 1px}
+body[data-game="16"] .pzremote[data-phase="vote"] .pzpick{--cols:3}
+body[data-game="16"] .pzremote[data-phase="vote"] .courses{display:none}
+body[data-game="16"] .pzremote .pzclue{margin:5px auto;padding:5px;font-size:15px}
+body[data-game="16"] .pzremote .pzquestion{margin:4px auto}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="16"] .mrReveal{animation:mrUnseal .65s ease-out both}
+ body[data-game="16"] .order.masked{animation:mrUnseal .55s .25s both;box-shadow:0 0 22px #ffc25766}
+ body[data-game="16"] .order em{animation:mrStamp .35s ease-out both}
+ @keyframes mrUnseal{from{transform:perspective(500px) rotateX(-80deg);opacity:0}70%{transform:perspective(500px) rotateX(10deg)}}
+ @keyframes mrStamp{from{transform:scale(1.25) rotate(-8deg);opacity:0}}
+}
+
+
+
+
+/* Doblaje de saldo · mesa de mezclas y pase de finalistas */
+body[data-game="26"] .pzremote .dubMix{--cols:3;gap:4px}
+body[data-game="26"] .pzremote .dubMix button[data-a]{font-size:14px;padding:4px;background:#21585e}
+body[data-game="26"] .pzremote .dubMix button:disabled{font-size:13px}
+body[data-game="26"] .pzremote[data-phase="play"] .pzpad{margin:5px auto;gap:4px}
+body[data-game="26"] .pzremote[data-phase="play"] .pzpad button{font-size:15px;min-height:44px;padding:4px}
+body[data-game="26"] .pzremote[data-phase="play"] .pzsub{margin:4px auto;color:#ffdc61;font-weight:800}
+body[data-game="26"] .pzremote[data-phase="play"] .dubQuote{min-height:4.5em;margin-bottom:6px}
+body[data-game="26"] .dubCredit{display:block;color:#852346;font:900 clamp(14px,1.3vw,20px)/1.3 system-ui;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+body[data-game="26"] :is(.dubT1.dubQuote,.dubT1 .dubQuote){border-style:dashed;font-style:italic}
+body[data-game="26"] :is(.dubT2.dubQuote,.dubT2 .dubQuote){font-weight:950;box-shadow:4px 5px #fa4b68}
+body[data-game="26"] :is(.dubT3.dubQuote,.dubT3 .dubQuote){color:#582063;box-shadow:4px 5px #58eed2}
+body[data-game="26"] .dubStage{padding:0 6px;min-height:18dvh;background:radial-gradient(ellipse at 10% 50%,#ffb74d55,transparent 58%)}
+body[data-game="26"] .pz:not(.pzremote) .dubStage .dubQuote{font-size:clamp(18px,min(2.1vw,3.3vh),32px);text-wrap:balance}
+body[data-game="26"] .dubList:has(>div:nth-child(7)){font-size:clamp(14px,min(1.25vw,2.1vh),20px);line-height:1.15}
+body[data-game="26"] .dubList strong{color:#ffdc61}
+body[data-game="26"] .dubWin strong{color:#281932}
+body[data-game="26"] .pz:has(.dubList>div:nth-child(7)) .pzcards{display:none}
+@media (max-height:740px) and (orientation:portrait){
+ body[data-game="26"] .pzremote[data-phase="play"] .pzboard{max-height:10dvh}
+}
+body[data-game="26"] .pzremote .dubMix button.pzhigh[data-a]{background:#ffdc61;color:#180f24}
+
+/* Decisiones privadas y señales comunes */
+body[data-kind="2"] .pzremote .pzclue{line-height:1.26;text-wrap:balance}
+body[data-kind="2"] .pzremote .pzhand{min-width:0}
+body[data-kind="2"] .pzremote .pzpad button.pzhigh{animation:none}
+body[data-kind="2"] .pzremote .pzpad button[aria-pressed=true]{border:2px solid #fff;box-shadow:inset 0 0 0 1px #132033}
+.railSignal .pzpad{--cols:4}
+body[data-game="2"] .railSignal button{background:#102438;color:#ffd27b;border:1px dashed #ffd27b}
+body[data-game="2"] .railSignal button.pzhigh{background:#ffe5a0;color:#122239}
+body[data-game="2"] .pzhand .pzsub{margin:3px auto;font-weight:700}
+body[data-game="22"] .pzlocked~.pzpad{--cols:2}
+.marketOld{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+ .marketOld{animation:pzSwapFruit 1.6s steps(1) 3}
+ .marketNew{animation:pzSwapFruit 1.6s steps(1) 3 reverse}
+ @keyframes pzSwapFruit{0%{opacity:1}50%,100%{opacity:0}}
+}
+/* Las zonas del dial solo se activan si caben sin solaparse. */
+@media(max-width:600px),(max-height:1050px){
+ body[data-game="28"] .dialTap{display:none}
+}
+body[data-game="30"] .cargoTouch{width:min(100%,360px)}
+body[data-game="30"] .cargoTap{min-height:44px}
+body[data-game="26"] .pzremote[data-phase="play"] .pzhand{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px
+}
+body[data-game="26"] .pzremote[data-phase="play"] .pzhand .pzpad{margin:0;width:100%}
+body[data-game="26"] .pzremote[data-phase="play"] .pzhand :is(.dubMix,.pzconfirm,.pzlocked){grid-column:1/-1}
+body[data-game="26"] .pzremote[data-phase="play"] :is(.pzpick,.pzextra){grid-row:3;grid-auto-rows:1fr}
+body[data-game="26"] .pzremote[data-phase="vote"] .pzpick{--cols:5}
+body[data-game="26"] .pzremote[data-phase="vote"] .pzpick button{text-align:center;font-size:18px}
+.dubBallot{overflow:auto;max-height:36dvh;text-align:left;scrollbar-color:#ffdc61 #291428}
+.dubBallot div{padding:6px 9px;border-bottom:1px solid #fff3;background:#221226}
+.dubBallot b{color:#ffdc61}
+.dubBallot .dubSelected{background:#235557;box-shadow:inset 4px 0 #75ffde}
+body[data-game="16"] .pzremote[data-phase="vote"] .orders{overflow:auto;max-height:35dvh}
+body[data-game="16"] .pzremote[data-phase="vote"] .pzhand>.pzsub{display:none}
+body[data-game="4"] .pzremote .pzextra{--cols:6}
+body[data-game="4"] .pzremote .pzextra[data-count="3"]{--cols:3}
+body[data-game="4"] .pzremote .pzextra[data-count="4"]{--cols:4}
+body[data-game="4"] .pzremote .pzextra[data-count="5"]{--cols:5}
+body[data-game="4"] .pzremote .pzextra{gap:4px}
+@media(max-height:700px){
+ body[data-kind="2"] .pzremote{padding:5px}
+ body[data-kind="2"] .pzremote .pzbar{margin:3px auto}
+ body[data-kind="2"] .pzremote .pzquestion{margin:4px auto;font-size:16px}
+ body[data-kind="2"] .pzremote .pzclue{margin:4px auto;padding:5px;font-size:15px}
+ body[data-kind="2"] .pzremote .pzpad{margin:4px auto;gap:4px}
+ body[data-kind="2"] .pzremote .pzpad button{min-height:44px;padding:4px 2px}
+ body[data-game="2"] .pzremote[data-phase]:has(.pzpick) .pzscene .pzsub{font-size:13px;margin:3px 0}
+ body[data-game="4"] .pzremote[data-phase="play"]:has(.pzpick) .pzboard{max-height:6dvh;margin:2px auto}
+ body[data-game="4"] .pzremote .pzscene .pzsub{margin:2px auto}
+ body[data-game="4"] .pzremote .pzhand>*{margin:2px 0}
+ body[data-game="16"] .pzremote[data-phase="play"] :is(.pzpick,.pzextra) button::before{display:none}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzboard{max-height:9dvh;margin:0 auto}
+ body[data-game="16"] .pzremote .pzhand .pzsub{margin:1px auto}
+ body[data-game="16"] .pzremote[data-phase="vote"] .orders{max-height:15dvh}
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzscene .pzsub{margin:3px auto}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzhand button{font-size:13px;line-height:1.12}
+ body[data-game="26"] .pzremote[data-phase="play"] .dubQuote{min-height:3.5em;font-size:14px}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzboard{margin:0}
+ body[data-game="28"] .pzremote .dialTouch{width:min(100%,22dvh * 1.87)}
+ body[data-game="30"] .pzremote .pzpick .pzmini{height:42px}
+ body[data-game="30"] .pzremote .pzscene .pzsub{margin:2px}
+}
+@media(max-width:355px){
+ body[data-game="28"] .pzremote .pzpick{--cols:6}
+ body[data-game="28"] .pzremote .pzpick button:last-child{grid-column:span 2}
+}
+@media(orientation:landscape) and (max-height:540px) and (min-width:620px){
+ body[data-kind="2"] .pzremote .pzscene{min-width:0}
+ body[data-game="4"] .pzremote[data-phase="play"]:has(.pzpick) .pzboard{max-height:26dvh}
+ body[data-game="4"] .pzremote .pzhand{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+ body[data-game="4"] .pzremote .pzhand>*{grid-column:1/-1;margin:0;width:100%}
+ body[data-game="4"] .pzremote .pzhand :is(.airUpgrade,.pzconfirm){grid-column:auto}
+ body[data-game="4"] .pzremote .pzhand :is(.airUpgrade,.pzconfirm) button{font-size:13px}
+ body[data-game="16"] .pzremote[data-phase="play"]:has(.pzpick){grid-template-columns:36% 1fr;grid-template-rows:auto auto 18px 93px 18px 93px auto}
+ body[data-game="16"] .pzremote[data-phase="play"]:has(.pzpick) .pzhand{display:contents}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzscene{grid-column:1;grid-row:3/5;position:static}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzhand .pzclue{grid-area:3/1/5/2;align-self:end;width:100%;margin:0}
+ body[data-game="16"] .pzremote[data-phase="play"] .mrPrompt{grid-area:5/1/7/2;margin-top:8px}
+ body[data-game="16"] .pzremote[data-phase="play"] .mrStories{grid-area:6/1/8/2;margin-top:38px}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzpick{grid-area:4/2}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzextra{grid-area:6/2}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzconfirm{grid-area:7/2}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzhand>.pzsub{grid-column:2;width:100%}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzboard{max-height:14dvh!important}
+ body[data-game="16"] .pzremote[data-phase="play"] .pzpad{width:100%;margin:1px auto}
+ body[data-game="16"] .pzremote[data-phase="vote"] .orders{max-height:54dvh}
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzpick{--cols:4}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzboard{max-height:32dvh!important}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzhand{gap:3px}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzhand .pzsub{margin:0}
+ body[data-game="26"] .dubBallot{max-height:57dvh}
+ body[data-game="28"] .pzremote .dialTouch{width:min(100%,83dvh)}
+}
+@media(orientation:portrait) and (max-height:700px){
+ body[data-game="2"] .pzremote[data-phase="play"] .pzscene .pzsub{display:none}
+ body[data-game="2"] .pzremote[data-phase="retry"] .pzquestion{display:none}
+ body[data-game="4"] .pzremote[data-phase="play"]:has(.pzpick) .pzboard{max-height:10dvh!important}
+ body[data-game="16"] .pzremote[data-phase="play"]:has(.pzpick) .banquet{display:none}
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzpick{--cols:4}
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzscene .pzsub{display:none}
+ body[data-game="26"] .pzremote[data-phase="play"] .pzboard{max-height:9dvh!important}
+}
+body[data-game="16"] .pzremote .mrActions:has(.pad+.pad){display:grid;grid-template-columns:2fr 1fr;gap:4px}
+body[data-game="16"] .pzremote .mrActions .pad{width:100%}
+body[data-game="16"] .pzremote .mrActions button{font-size:14px}
+body[data-game="16"] .pzremote[data-phase="vote"] .orders{scrollbar-color:#ffc981 #321320}
+body[data-game="16"] .pzremote[data-phase="vote"] .pzpick button{font-size:14px}
+@media(min-height:701px){
+ body[data-game="16"] .pzremote[data-phase="vote"] .orders{max-height:30dvh}
+}
+@media(orientation:landscape) and (max-height:540px){
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzpad{margin:2px auto}
+ body[data-game="16"] .pzremote[data-phase="vote"] .pzclue{font-size:14px}
+}
+
+/* El mando previsualiza en turquesa mientras se pulsa. El dorado viene del servidor. */
+body[data-game="28"] .dialNeedle{transform-origin:320px 264px;transform:rotate(var(--preview,var(--angle)));opacity:var(--shown)}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"]:active) .dialNeedle{opacity:1}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"]:active) .dialNeedle path{fill:#70fff2;stroke:#156d86}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="0"]:active){--preview:-90deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="1"]:active){--preview:-72deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="2"]:active){--preview:-54deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="3"]:active){--preview:-36deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="4"]:active){--preview:-18deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="5"]:active){--preview:0deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="6"]:active){--preview:18deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="7"]:active){--preview:36deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="8"]:active){--preview:54deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="9"]:active){--preview:72deg}
+body[data-game="28"] .pzremote:has(button[data-a^="pick"][data-v="10"]:active){--preview:90deg}
+@media(prefers-reduced-motion:no-preference){
+ body[data-game="28"] .pzbar i{transition:width 1s linear}
+ body[data-game="28"] .dialBeam{animation:pzSweep 2.4s ease-in-out infinite alternate}
+ body[data-game="28"] .dialBeat{transform-origin:320px 191px;animation:pzBeat .46s ease-in-out infinite alternate}
+ body[data-game="28"] .dialSpin{animation:pzVinyl 5.5s linear infinite}
+ body[data-game="28"] [data-phase="result"] .dialNeedle{animation:pzSweepIn .4s ease-out}
+ @keyframes pzSweep{from{transform:skewX(-11deg)}to{transform:skewX(11deg)}}
+ @keyframes pzBeat{from{transform:scaleY(.5)}to{transform:scaleY(1.13)}}
+ @keyframes pzVinyl{to{transform:rotate(360deg)}}
+ @keyframes pzSweepIn{from{transform:rotate(-90deg)}}
+}

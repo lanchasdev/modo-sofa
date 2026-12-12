@@ -1,0 +1,1655 @@
+[
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 0,
+  "title": "Isla a martillazos",
+  "n": 4,
+  "median": 110,
+  "min": 93,
+  "max": 125
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "id": 1,
+  "title": "Chiringuito a la deriva",
+  "n": 4,
+  "median": 19,
+  "min": 17,
+  "max": 20
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 2,
+  "title": "El último tren",
+  "n": 4,
+  "median": 43,
+  "min": 40,
+  "max": 44
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 3,
+  "title": "Gol de barrio",
+  "n": 4,
+  "median": 90,
+  "min": 90,
+  "max": 98
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "id": 4,
+  "title": "Ni de coña",
+  "n": 4,
+  "median": 66,
+  "min": 65,
+  "max": 67
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "id": 5,
+  "title": "Penalti de farol",
+  "n": 4,
+  "median": 64,
+  "min": 64,
+  "max": 64
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 6,
+  "title": "Festival a oscuras",
+  "n": 4,
+  "median": 91,
+  "min": 80,
+  "max": 107
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 7,
+  "title": "El cambio de turno",
+  "n": 4,
+  "median": 99,
+  "min": 97,
+  "max": 101
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 8,
+  "title": "El último ferry",
+  "n": 4,
+  "median": 26,
+  "min": 20,
+  "max": 43
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 9,
+  "title": "El último chiringuito",
+  "n": 4,
+  "median": 99,
+  "min": 91,
+  "max": 116
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "id": 10,
+  "title": "Marea baja",
+  "n": 4,
+  "median": 26,
+  "min": 24,
+  "max": 27
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 11,
+  "title": "Misión verbena",
+  "n": 4,
+  "median": 40,
+  "min": 40,
+  "max": 40
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 12,
+  "title": "Museo de los horrores",
+  "n": 4,
+  "median": 118,
+  "min": 98,
+  "max": 135
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "id": 13,
+  "title": "¿Antes o después?",
+  "n": 4,
+  "median": 69,
+  "min": 67,
+  "max": 70
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 14,
+  "title": "Obras a medianoche",
+  "n": 4,
+  "median": 37,
+  "min": 37,
+  "max": 37
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 15,
+  "title": "Viaje de fin de curso",
+  "n": 4,
+  "median": 63,
+  "min": 51,
+  "max": 73
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "id": 16,
+  "title": "El crítico infiltrado",
+  "n": 4,
+  "median": 73,
+  "min": 71,
+  "max": 74
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 17,
+  "title": "Tándem de feria",
+  "n": 4,
+  "median": 46,
+  "min": 46,
+  "max": 47
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 18,
+  "title": "El piso de los colegas",
+  "n": 4,
+  "median": 116,
+  "min": 106,
+  "max": 133
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 9,
+   "overflow": 0
+  },
+  "id": 19,
+  "title": "La caja del museo",
+  "n": 4,
+  "median": 26,
+  "min": 24,
+  "max": 27
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 20,
+  "title": "Aduana lunar",
+  "n": 4,
+  "median": 71,
+  "min": 71,
+  "max": 71
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 21,
+  "title": "Vestuario imposible",
+  "n": 4,
+  "median": 89,
+  "min": 80,
+  "max": 101
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 22,
+  "title": "Un píxel de más",
+  "n": 4,
+  "median": 137,
+  "min": 124,
+  "max": 145
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 23,
+  "title": "La grúa de peluches",
+  "n": 4,
+  "median": 16,
+  "min": 14,
+  "max": 18
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "id": 24,
+  "title": "El parte del tiempo",
+  "n": 4,
+  "median": 43,
+  "min": 41,
+  "max": 44
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 25,
+  "title": "Vóley de azotea",
+  "n": 4,
+  "median": 120,
+  "min": 78,
+  "max": 120
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 16,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 16,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 16,
+   "overflow": 0
+  },
+  "id": 26,
+  "title": "Doblaje de saldo",
+  "n": 4,
+  "median": 60,
+  "min": 58,
+  "max": 62
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 27,
+  "title": "El flan gigante",
+  "n": 4,
+  "median": 37,
+  "min": 34,
+  "max": 47
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "id": 28,
+  "title": "El dial del grupo",
+  "n": 4,
+  "median": 34,
+  "min": 33,
+  "max": 35
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 29,
+  "title": "Patines y pintura",
+  "n": 4,
+  "median": 90,
+  "min": 90,
+  "max": 90
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 3,
+   "overflow": 0
+  },
+  "id": 30,
+  "title": "La mudanza imposible",
+  "n": 4,
+  "median": 43,
+  "min": 41,
+  "max": 44
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 31,
+  "title": "Gran Premio del Paseo",
+  "n": 4,
+  "median": 65,
+  "min": 62,
+  "max": 69
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 32,
+  "title": "Copiloto de feria",
+  "n": 4,
+  "median": 84,
+  "min": 84,
+  "max": 84
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 33,
+  "title": "Rally de sobremesa",
+  "n": 4,
+  "median": 120,
+  "min": 120,
+  "max": 120
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 34,
+  "title": "Carritos cuesta abajo",
+  "n": 4,
+  "median": 60,
+  "min": 60,
+  "max": 60
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 35,
+  "title": "Relevo en chanclas",
+  "n": 4,
+  "median": 81,
+  "min": 72,
+  "max": 81
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 36,
+  "title": "La última boya",
+  "n": 4,
+  "median": 80,
+  "min": 80,
+  "max": 80
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 37,
+  "title": "Camareros de vértigo",
+  "n": 4,
+  "median": 25,
+  "min": 25,
+  "max": 25
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 38,
+  "title": "De incógnito en la plaza",
+  "n": 4,
+  "median": 90,
+  "min": 90,
+  "max": 90
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 39,
+  "title": "¿Quién lleva el coro?",
+  "n": 4,
+  "median": 60,
+  "min": 60,
+  "max": 60
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 40,
+  "title": "La foto de boda",
+  "n": 4,
+  "median": 45,
+  "min": 45,
+  "max": 45
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 2,
+   "overflow": 0
+  },
+  "id": 41,
+  "title": "El director despistado",
+  "n": 4,
+  "median": 60,
+  "min": 60,
+  "max": 60
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 42,
+  "title": "Paquete urgente",
+  "n": 4,
+  "median": 40,
+  "min": 32,
+  "max": 44
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 8,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 8,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 8,
+   "overflow": 0
+  },
+  "id": 43,
+  "title": "Reto o brindis",
+  "n": 4,
+  "median": 112,
+  "min": 112,
+  "max": 112
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 13,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 13,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 13,
+   "overflow": 0
+  },
+  "id": 44,
+  "title": "Chistes a quemarropa",
+  "n": 4,
+  "median": 112,
+  "min": 112,
+  "max": 112
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 10,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 10,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 10,
+   "overflow": 0
+  },
+  "id": 45,
+  "title": "Yo nunca exprés",
+  "n": 4,
+  "median": 140,
+  "min": 140,
+  "max": 140
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 46,
+  "title": "Ruleta de medianoche",
+  "n": 4,
+  "median": 82,
+  "min": 68,
+  "max": 106
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 7,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 7,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 7,
+   "overflow": 0
+  },
+  "id": 47,
+  "title": "Slots de la suerte",
+  "n": 4,
+  "median": 58,
+  "min": 58,
+  "max": 58
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 48,
+  "title": "Veintiuno",
+  "n": 4,
+  "median": 45,
+  "min": 45,
+  "max": 46
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 49,
+  "title": "¡Al huevo!",
+  "n": 4,
+  "median": 39,
+  "min": 39,
+  "max": 39
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 50,
+  "title": "Derbi de sofá",
+  "n": 4,
+  "median": 88,
+  "min": 87,
+  "max": 91
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 1,
+   "overflow": 0
+  },
+  "id": 51,
+  "title": "Bingo a gritos",
+  "n": 4,
+  "median": 131,
+  "min": 116,
+  "max": 138
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "id": 52,
+  "title": "Dados de farol",
+  "n": 4,
+  "median": 76,
+  "min": 76,
+  "max": 76
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 5,
+   "overflow": 0
+  },
+  "id": 53,
+  "title": "Pose de leyenda",
+  "n": 4,
+  "median": 72,
+  "min": 72,
+  "max": 72
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 54,
+  "title": "Galope estelar",
+  "n": 4,
+  "median": 72,
+  "min": 72,
+  "max": 72
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 6,
+   "overflow": 0
+  },
+  "id": 55,
+  "title": "Duelo de auras",
+  "n": 4,
+  "median": 72,
+  "min": 72,
+  "max": 72
+ },
+ {
+  "320": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "390": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "740": {
+   "first": true,
+   "small": [],
+   "below": [],
+   "all": 4,
+   "overflow": 0
+  },
+  "id": 56,
+  "title": "La isla de oro",
+  "n": 4,
+  "median": 192,
+  "min": 192,
+  "max": 192
+ }
+]

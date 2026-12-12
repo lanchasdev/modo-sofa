@@ -1,0 +1,1 @@
+{"name":"modo-sofa","version":"1.0.0","private":true,"scripts":{"start":"node server.cjs","test":"node tests/sala.cjs"},"dependencies":{"morphdom":"^2.7.8","qrcode":"^1.5.4","ws":"^8.23.2"},"devDependencies":{"playwright":"^1.66.0"}}

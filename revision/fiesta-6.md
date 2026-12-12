@@ -1,0 +1,8 @@
+# Juego 4 · Ni de coña
+
+- 72 dilemas en 12 temas. Seis escalas alternan tres situaciones de amigos y tres desafíos. Sin repetir tema en la partida.
+- Vota sí o no y calcula cuántos de los demás dirán sí. Exacto +2, a uno +1. Botón Doble opcional y reversible antes de confirmar. Una vez por partida da +4 al acertar o cero. Los bots también lo usan.
+- Al confirmar se oculta la elección. Despegue con cuenta atrás visual de 1,6 s y panel de sí/no, margen, empates, unanimidad y predicciones exactas. El mando indica su propio error. Menos de tres respuestas válidas anula la ronda sin gastar el doble. Se mantiene la regla del motor que acepta elecciones completas al agotarse el tiempo.
+- Se conserva la API y el marcador público de puntos. Cada mando recibe solo su propia ficha. Como en cualquier recuento exacto, la unanimidad o conocer otros votos permite deducir respuestas. La pausa es visual, la puntuación y agregados llegan al cerrar la ronda. El sonido de puntos de sala.js puede anticipar el premio al dueño del mando. No requiere integración en sala.js. Opcionalmente excluir el 4 de la señal inmediata de puntos si se prefiere.
+- Cambios solo en bloque de juego 4 de puzles.js, CSS al final de puzles.css, fila 4 de games.json y tests/mejora6.cjs. Sin dependencias ni commits.
+- Probado con PORT=3546 node server.cjs y PORT=3546 node tests/mejora6.cjs en Chrome local, tele 1366×768, dos móviles 390×844 y 320×568 y bot. Última pasada 516 estados comprobados. También pasaron node tests/puzles.cjs, node tests/puzles-formatos.cjs y PORT=3546 node tests/puzles-navegador.cjs 4. Comprobados además el mínimo de tres respuestas, la unanimidad y el doble en el motor.

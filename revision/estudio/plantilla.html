@@ -1,0 +1,102 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modo Sofá · Cuaderno de juego</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101419;color:#f6f7ef;font:16px/1.65 system-ui,sans-serif;--lime:#d8fc70;--mint:#84e4cf;--line:#313842;--dim:#b3bfc9}a{color:var(--mint);text-underline-offset:3px}aside{width:274px;position:fixed;inset:0 auto 0 0;background:#161c22;padding:25px 16px;overflow:auto;border-right:1px solid var(--line)}em.logo{color:var(--lime);font:bold 26px system-ui;letter-spacing:-1.6px;display:block;padding:0 12px 19px}nav a{display:block;color:var(--dim);text-decoration:none;padding:9px 10px;font-size:14px;border-radius:9px}nav a:hover,nav a.active{background:#29312f;color:var(--lime)}nav b{font:12px monospace;margin-right:10px;color:var(--mint)}main{margin-left:274px;padding:4vw 5vw 9vh}section,article{max-width:970px;margin:auto}article{overflow-wrap:anywhere;color:#d9e0e5;font-size:17px}article p,article ul,article ol{max-width:78ch}article strong,h1,h2,h3{color:#fff}h1,h2,h3{line-height:1.13;text-wrap:balance;letter-spacing:-.036em}h1{font-size:clamp(34px,4vw,60px);margin:26px 0}article h1+ p{color:#fff;font-size:1.14em}h2{font-size:30px;margin:2em 0 .7em;border-top:1px solid var(--line);padding-top:1em}h3{font-size:23px;margin-top:1.6em;color:var(--lime)}li{margin-bottom:9px}table,pre{display:block;overflow:auto;background:#181e25;border-radius:14px;border-collapse:collapse;font-size:14px}td,th{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);min-width:108px;overflow-wrap:normal}th{color:var(--lime)}pre{padding:18px}code{color:var(--mint)}select,button,.btn{font:600 15px system-ui;padding:12px 14px;border-radius:12px;background:#242d36;color:white;border:1px solid #49545d;max-width:100%;cursor:pointer;text-decoration:none;min-height:46px}.btn{background:var(--lime);color:#152113;border-color:transparent}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#pick{flex:1;min-width:0}#mobile{display:none}.stage{margin:18px 0;display:grid;grid-template-columns:3.47fr 1fr;gap:12px;align-items:center}.stage img{width:100%;display:block;border-radius:12px}.stage a{cursor:zoom-in}small{display:block;color:var(--mint);font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin-bottom:12px}.facts{font-size:15px;color:var(--dim)}.facts b{color:#fff}summary{cursor:pointer;color:var(--mint);font-weight:600;padding:12px 0}details{border-bottom:1px solid var(--line)}details:first-of-type{margin-top:16px;border-top:1px solid var(--line)}textarea{width:100%;margin:12px 0;background:#1a222b;border:1px solid #49545d;border-radius:12px;color:white;font:16px/1.5 system-ui;padding:12px}#log{padding-bottom:18px}#more{margin-top:42px}
+@media(max-width:940px){aside{width:auto;position:sticky;z-index:3;top:0;padding:10px 4vw;display:flex;align-items:center;gap:15px}em.logo{padding:0;white-space:nowrap;font-size:21px}nav{display:none}#mobile{display:block;flex:1;min-width:0;font-size:13px;padding:8px}main{margin:0;padding:25px 5vw}article{font-size:16px}.stage{gap:6px}.stage img{border-radius:6px}h2{font-size:25px}#pick{flex-basis:100%}#jump{flex:1}h2,h3,article{scroll-margin-top:84px}}
+@media print{aside,section,#more{display:none}main{padding:0;margin:0}article[hidden],article{display:block;color:black;break-before:page;font-size:10pt}body,table,pre{background:white}h1,h2,h3,th,strong,article strong,article h1+p,code,a{color:black}table{font-size:8pt;display:table}td,th{min-width:0;padding:4px}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+<aside><em class="logo">◉ modo sofá</em><select aria-label="Capítulo" id="mobile">@@CHOICES</select><nav>@@LINKS</nav></aside>
+<main><section><small id="meta"></small><div class="toolbar"><select id="pick" aria-label="Ver un juego"></select><button id="jump">Leer capítulo ↓</button><a class="btn" id="play" target="_blank">Jugar ↗</a></div>
+<div class="stage"><a target="_blank"><img alt="Pantalla compartida"></a><a target="_blank"><img alt="Mando del móvil"></a></div>
+<div class="facts" id="facts"></div><details><summary>Mediciones antes y después</summary><div id="measure"></div></details><details><summary>Prueba con amigos · anotar revancha y dificultades</summary><div id="log"><p class="facts">Haz la pregunta antes de sugerir otro título. ¿Quién repetiría ahora mismo? Apunta qué gesto costó y qué jugada contaron al terminar.</p><div class="toolbar"><label>Grupo <select id="group"></select></label><label>Repetirían <select id="again"></select></label></div><textarea rows="3" aria-label="Notas del juego" placeholder="La pareja de atrás pidió revancha al cambiar de piloto…"></textarea><div class="toolbar"><button id="save">Guardar sesión</button><button id="download" disabled>Descargar notas</button><span class="facts" role="status" id="saved"></span></div><div id="ranking" class="facts"></div></div></details></section>
+@@ARTICLES
+<section><button id="more">Volver arriba ↑</button></section></main>
+<script>
+const {games,sections,before,after,perf}=@@DATA
+const $=q=>document.querySelector(q),pick=$('#pick'),mobile=$('#mobile')
+let id=32,key
+games.map((g,i)=>[g[1],i]).sort((a,b)=>a[0].localeCompare(b[0],'es')).forEach(([name,i])=>pick.add(new Option(name,i)))
+let log=[]
+try{log=JSON.parse(localStorage.getItem('estudioSesiones')||'[]')}catch{}
+const group=$('#group'),again=$('#again')
+function resetGroup(){
+ again.replaceChildren(new Option('Sin medir',''))
+ for(let i=0;i<=Number(group.value);i++)again.add(new Option(i,i))
+}
+group.onchange=resetGroup
+function countLog(local=true){
+ const stats=new Map()
+ for(const entry of log){
+  if(entry.repetirian===null)continue
+  const row=stats.get(entry.juego)||{yes:0,total:0,n:0}
+  row.yes+=entry.repetirian;row.total+=entry.grupo;row.n++
+  stats.set(entry.juego,row)
+ }
+ const list=$('#ranking')
+ list.replaceChildren()
+ if(stats.size){
+  const heading=document.createElement('h3')
+  heading.textContent='¿Quién repetiría?'
+  list.append(heading)
+  for(const [name,r] of [...stats].sort((a,b)=>b[1].yes/b[1].total-a[1].yes/a[1].total||b[1].total-a[1].total)){
+   const i=games.findIndex(g=>g[1]===name)
+   if(i<0)continue
+   const label=document.createElement('a'),meter=document.createElement('meter')
+   label.href='#'+sections[i]+'/'+i
+   label.textContent=name
+   meter.max=r.total;meter.value=r.yes;meter.style.cssText='display:block;width:100%;height:18px;margin:0 0 12px'
+   meter.setAttribute('aria-label','Repetirían '+name)
+   list.append(label,' · '+r.yes+' de '+r.total+' votos · '+r.n+(r.n===1?' sesión':' sesiones'),meter)
+  }
+  list.append('Se suman las respuestas de cada sesión que tenga votos. Una misma persona puede haber participado en varias noches.')
+ }
+ const notes=log.filter(e=>e.juego===games[id][1]&&e.nota).slice(-5).reverse()
+ for(const entry of notes){
+  const line=document.createElement('p')
+  line.textContent=new Date(entry.fecha).toLocaleDateString('es-ES')+' · '+entry.nota
+  list.append(line)
+ }
+ $('#download').disabled=!log.length
+ $('#saved').textContent=log.length?(local?'Notas locales · ':'Descarga antes de cerrar · ')+log.length:''
+}
+$('#save').onclick=()=>{
+ const note=$('textarea').value.trim()
+ if(!note&&!again.value){$('#saved').textContent='Anota un gesto o los votos.';return}
+ log.push({fecha:new Date().toISOString(),juego:games[id][1],grupo:+group.value,repetirian:again.value===''?null:+again.value,nota:note})
+ try{localStorage.setItem('estudioSesiones',JSON.stringify(log));countLog()}catch{countLog(false)}
+ $('textarea').value='';resetGroup()
+}
+$('#download').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(log,null,2)],{type:'application/json'}))
+ a.download='sesiones-sofa.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+let current
+function show(){
+ const route=location.hash.slice(1).split('/')
+ key=[...mobile.options].some(o=>o.value===route[0])?route[0]:'direccion'
+ if(games[route[1]])id=+route[1]
+ else if(sections.includes(key)&&sections[id]!==key)id=sections.indexOf(key)
+ mobile.value=key;pick.value=id
+ document.querySelectorAll('article').forEach(e=>e.hidden=e.id!==key)
+ document.querySelectorAll('nav a').forEach(e=>e.classList.toggle('active',e.hash==='#'+key))
+ const [,title,n,t,d,m,mode]=games[id]
+ if(current!==id){
+  current=id;group.replaceChildren()
+  const sizes=n.match(/\d+/g).map(Number)
+  for(let i=2;i<=12;i++)if(n.includes('–')?i>=sizes[0]&&i<=sizes[1]:sizes.includes(i))group.add(new Option(i,i))
+  resetGroup();$('textarea').value='';countLog()
+ }
+ $('#meta').textContent=n+' jugadores   /   '+t+'   /   '+mode
+ $('.stage').querySelectorAll('img').forEach((img,j)=>{img.parentNode.href=img.src='../'+(j?'':'tv-')+id+'.jpg';img.alt=(j?'Mando de ':'Tele de ')+title})
+ $('#play').href='http://localhost:3230/sala?id='+id
+ $('#facts').innerHTML='<b>'+d+'</b> '+m
+ const row=(what,f)=>'<tr><td>'+what+'</td><td>'+f(before,'original')+'</td><td>'+f(after,'actual')+'</td></tr>'
+ $('#measure').innerHTML='<table><tr><th>Indicador</th><th>Antes</th><th>Ahora</th></tr>'+[320,390,740].map(w=>row(w+' px',a=>{const s=a[id][w];return [s.small.length?'Objetivos pequeños · '+s.small.join(', '):'',s.below.length?'Desplazar · '+s.below.join(', '):''].filter(Boolean).join(' / ')||'Sin avisos'})).join('')+row('Duración con bots',a=>a[id].median+' s')+['mando','tv'].map(r=>row('Actualización '+r,(_,v)=>perf[v][r].data[id].ms.toFixed(3)+' ms')).join('')+'</table><p class="facts">Los controles y las duraciones se comparan con el diagnóstico inicial. Los tiempos de actualización comparan las dos últimas versiones. 20 partidas simuladas por juego. Las muestras del primer asiento señalan objetivos de menos de 44 px y acciones más allá del primer encuadre. El tiempo de actualización en Chrome incluye el cálculo de la disposición. Quedan fuera el dibujo final, la red y la pantalla física.</p>'
+ window.scrollTo(0,0)
+}
+mobile.onchange=()=>location.hash=mobile.value
+pick.onchange=()=>location.hash=sections[+pick.value]+'/'+pick.value
+$('#jump').onclick=()=>($('#'+key+' [data-title="'+id+'"]')||$('#'+key)).scrollIntoView()
+$('#more').onclick=()=>window.scrollTo(0,0)
+window.addEventListener('hashchange',show);show()
+</script></html>

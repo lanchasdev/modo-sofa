@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.codex-attachments/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+# Copias de trabajo. El juego incluye los recursos WebP y la galería.
+/visuales/**/*.png
+/Modo-Sofa.html

@@ -1,0 +1,515 @@
+[
+  [
+    0,
+    "Isla a martillazos",
+    "2–8",
+    "2–4 min",
+    "Equipa tu isla antes de tres emergencias. ¿Protegéis el campamento o salís por un tesoro que solo podéis cobrar si la otra isla se queda?",
+    "Puja por turnos o aconseja al capitán. Cada tres lotes vota en secreto qué hará tu isla.",
+    "Puja"
+  ],
+  [
+    1,
+    "Chiringuito a la deriva",
+    "2–6",
+    "Hasta 2 min",
+    "Ocho pedidos del día a la noche. Cocinad entre dos para ganar tiempo en la plancha y lanzad agua para rescatar al compañero.",
+    "Ir mueve al chef. Pasar mueve la bandeja. Añade o lanza fruta, asa y saca en verde. Entrega por los extremos.",
+    "Botones"
+  ],
+  [
+    2,
+    "El último tren",
+    "2–6",
+    "4 min",
+    "Un panel de estación, cuatro trenes y una maleta perdida. Solo hay 30 segundos para encontrarla.",
+    "Lee tu pista en voz alta. Usa la bandera para proponer un andén a todos y vota en secreto. Tenéis que coincidir.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Gol de barrio",
+    "2, 4, 6, 8",
+    "90 s + hasta 20 s de gol de oro",
+    "Tres canchas con reglas de gol doble. Pide el pase a un compañero, recarga el sprint en el hielo y remata de primeras en el césped.",
+    "Muévete con la palanca. Pasa o toca, usa el sprint para regatear y dispara enseguida a una esquina para lanzar un cañonazo.",
+    "Movimiento"
+  ],
+  [
+    2,
+    "Ni de coña",
+    "3–12",
+    "2–4 min",
+    "¿Vivirías con todo este grupo un año a cambio de alquiler gratis? Seis dilemas para descubrir cuánto conoces a tus amigos. La tele muestra el recuento sin identificar votos.",
+    "Vota sí o no y predice cuántos de los demás dirán sí. Acierta para sumar 2 puntos o quédate a uno para sumar 1. Una vez por partida puedes jugar el doble y ganar 4 o nada.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Penalti de farol",
+    "2–8",
+    "2 min",
+    "Primero se ve la carrera del lanzador. Al revelar las decisiones, el portero intenta adivinar la esquina. Gana quien marque más en cinco tiros.",
+    "Elige esquina en secreto. Puedes dar una pista falsa una vez por tanda. Desde la grada, pronostica el resultado y encadena aciertos sin alterar el marcador.",
+    "Elegir"
+  ],
+  [
+    0,
+    "Festival a oscuras",
+    "3–6",
+    "5–7 min",
+    "De 3 a 6 personas pujan en secreto por artistas ficticios, baños, sombra y escenarios. Se muestran todas las ofertas a la vez. En caso de empate, prioridad rotatoria visible.",
+    "Mira el parte actual y el siguiente antes de pujar. El último parte activo duplica el valor de una familia.",
+    "Puja"
+  ],
+  [
+    2,
+    "El cambio de turno",
+    "2–12",
+    "3 min",
+    "Un bazar ilustrado durante ocho segundos. Baja una persiana y al abrirse ha cambiado un detalle.",
+    "Tocas uno de cuatro sectores. Puedes gastar una lupa por partida para volver a ver el original en tu móvil. Cada acierto suma uno y la tele amplía el detalle.",
+    "Elegir"
+  ],
+  [
+    1,
+    "El último ferry",
+    "3–6",
+    "3 min",
+    "Un ferry visita islas que se inundan. Hay que recoger a doce turistas y llegar a puerto.",
+    "Uno elige rumbo, otro distribuye plazas y el resto anuncia mareas y abre embarcaderos. Cambian los papeles en cada isla.",
+    "Botones"
+  ],
+  [
+    0,
+    "El último chiringuito",
+    "2–6",
+    "5–7 min",
+    "Compras locales e ingredientes en una primera fase. En la segunda, cada persona elige en secreto qué local ofrecer a los turistas de cada ronda.",
+    "Abre un local o reserva el turno en las primeras oleadas. Cada local abre una vez y la especialidad de la oleada vale el triple.",
+    "Puja"
+  ],
+  [
+    2,
+    "Marea baja",
+    "2–8",
+    "5 min",
+    "Una isla con cuatro calas. Cada noche sube el agua y desaparece una.",
+    "Toca una cala y confirma en secreto. Cada cala segura da una ración por persona hasta su capacidad. Necesitáis dos raciones por jugador en tres noches.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Misión verbena",
+    "3–8",
+    "90 s",
+    "Hay que completar seis escenas de un concierto de pueblo. El público reacciona al confeti, luces y música.",
+    "Cada uno tiene dos efectos y recibe una indicación para otra persona. Hay cinco segundos para coordinar la escena.",
+    "Botones"
+  ],
+  [
+    0,
+    "Museo de los horrores",
+    "3–8",
+    "5–7 min",
+    "Colecciona objetos absurdos en subastas que alternan pujas abiertas y secretas. Adivina qué familia será la más popular.",
+    "Cada compra suma uno de popularidad. Sella una compra ajena una vez para sumar otro. Cada pieza de las familias líderes vale tres puntos extra.",
+    "Puja"
+  ],
+  [
+    2,
+    "¿Antes o después?",
+    "2–10",
+    "4 min",
+    "Una cinta de casete recorre una línea temporal con dos hitos fechados. Aparece un tercer objeto.",
+    "Tocas antes, entre o después. Por ejemplo, ¿cuándo apareció el euro en efectivo respecto a los años 2000 y 2005? Se revela el año al final. Un punto por acierto y una ficha para doblar una ronda.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Obras a medianoche",
+    "2–6",
+    "2 min",
+    "Un autobús nocturno se acerca a cruces sin terminar. Ganáis al conectar cinco paradas.",
+    "Elige la forma de tu tramo para unir el autobús y la parada entre todos.",
+    "Elegir"
+  ],
+  [
+    0,
+    "Viaje de fin de curso",
+    "4–8",
+    "5–7 min",
+    "¿Playa, montaña o ciudad? Da pistas a tu equipo sobre tu destino favorito sin nombrar la categoría.",
+    "Cada viajero cuyo deseo se cumpla aporta 4 puntos al equipo.",
+    "Puja"
+  ],
+  [
+    2,
+    "El crítico infiltrado",
+    "4–9",
+    "5 min",
+    "Cuatro cenas, dos reservas y un infiltrado que tampoco sabe que lo es. ¿Quién se inventó lo del anillo perdido?",
+    "Elige entrante y postre. El rombo marca tu recuerdo real, pero puedes contar otra versión. Toca un nombre para retar en público o confirma tu voto secreto. Si una mayoría absoluta descubre al infiltrado, cada miembro del grupo suma un punto. Si se escapa, suma dos.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Tándem de feria",
+    "4, 6",
+    "90 s",
+    "Dos o tres bicicletas recorren una feria. Gana la pareja que más banderines recoja en dos vueltas.",
+    "Una persona cambia de carril y otra alterna pedalear y frenar. Cambian al terminar la vuelta.",
+    "Botones"
+  ],
+  [
+    0,
+    "El piso de los colegas",
+    "3–8",
+    "2–3 min",
+    "Monta un piso con lujos absurdos, elige una sala gratis y convence a tus colegas de que vivir sin ducha merece la pena.",
+    "Puja en secreto. Tienes cinco segundos para destacar un lujo o pasar al siguiente piso. Vota otro piso. El valor desempata.",
+    "Puja"
+  ],
+  [
+    2,
+    "La caja del museo",
+    "2–4",
+    "4 min",
+    "Una vitrina con cuatro ruedas de símbolos y una silueta que se va iluminando.",
+    "Guía a tus amigos y confirma tus ruedas. Un fallo marca la primera rueda equivocada y cuesta diez segundos. Abrid tres vitrinas en tres minutos.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Aduana lunar",
+    "2–6",
+    "2 min",
+    "Paquetes de turistas extraterrestres caen por cintas. Hay que enviar veinte a la nave correcta.",
+    "Cada móvil controla una bifurcación. Solo el último puesto conoce los símbolos que admite cada nave.",
+    "Botones"
+  ],
+  [
+    0,
+    "Vestuario imposible",
+    "2–8",
+    "5–7 min",
+    "Ficha animales para cubrir la defensa, el medio y el ataque. Decide cuándo pagar más por la posición que te falta.",
+    "Cada pareja de posiciones distintas suma 3 puntos al valor de tu plantilla.",
+    "Puja"
+  ],
+  [
+    2,
+    "Un píxel de más",
+    "2–12",
+    "3 min",
+    "Un mosaico se va aclarando en tres fases. Cuatro nombres posibles desde el inicio.",
+    "Responde por tres, dos o un punto según la fase. Tras elegir puedes pronosticar si acertará la mayoría, sin jugarte puntos.",
+    "Elegir"
+  ],
+  [
+    1,
+    "La grúa de peluches",
+    "2–4",
+    "90 s",
+    "Se rescatan peluches de una máquina gigante. Se puntúa por completar familias.",
+    "Una persona mueve la grúa en horizontal y otra en vertical. Con tres o cuatro se añaden pinza y cinta de salida.",
+    "Movimiento"
+  ],
+  [
+    2,
+    "El parte del tiempo",
+    "3–8",
+    "5 min",
+    "Un mapa animado enseña el recorrido de una nube sobre una ciudad.",
+    "Cada persona conoce el viento de un turno y puede mandar una flecha. Toca el barrio en el mapa y confirma. Si acierta más de la mitad salváis la verbena.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Vóley de azotea",
+    "2, 4, 6",
+    "2 min",
+    "Una sábana hace de red entre edificios. Encadenar dos toques distintos permite enviar un globo que el viento desvía. Gana quien llegue a siete.",
+    "Mueve la palanca a los lados y golpea cuando aparezca el aro verde.",
+    "Movimiento"
+  ],
+  [
+    2,
+    "Doblaje de saldo",
+    "3–10",
+    "5–6 min",
+    "Cuatro tiras de cómic buscan guionista. La tele interpreta las frases anónimas y revela quién firma cada remate tras la votación.",
+    "Une un inicio y un remate. Puedes cambiar los remates una vez, elegir el tono y dedicar la frase a alguien de la sala. Vota por letra tu favorita entre las demás. Cada voto vale un punto.",
+    "Elegir"
+  ],
+  [
+    1,
+    "El flan gigante",
+    "2–6",
+    "70 s",
+    "Llevad el flan 100 m entre baches, ráfagas, carritos e hielo. Centradlo para acelerar y salvadlo antes de que acabe la cuenta atrás.",
+    "Mantén pulsado o levanta tu borde del móvil cuando baje tu lado. Suelta o nivela el móvil al equilibrar la bandeja. Cada 20 m guardáis el avance.",
+    "Botones"
+  ],
+  [
+    2,
+    "El dial del grupo",
+    "3–10",
+    "5 min",
+    "Una escala de «planazo» a «pesadilla» y una propuesta como «karaoke con tu jefe».",
+    "La persona protagonista marca con el teclado en secreto de 0 a 10. Los demás intentan acercarse. Dos puntos por clavar la cifra y uno por desviarse una unidad. Cambia la persona en cada ronda.",
+    "Elegir"
+  ],
+  [
+    1,
+    "Patines y pintura",
+    "4–8",
+    "90 s",
+    "Dos cuadrillas pintan una plaza. Gana la que cubra más baldosas. Los charcos borran el rastro.",
+    "Toca izquierda o derecha para girar 90 grados. Recarga pintura sobre tu propio color.",
+    "Botones"
+  ],
+  [
+    2,
+    "La mudanza imposible",
+    "2–6",
+    "5 min",
+    "Una furgoneta con seis huecos y muebles de distintas formas. Vista cenital de catálogo de muebles.",
+    "Cada persona elige pieza y orientación de su pedido en secreto. La tele encaja las piezas por orden visible. Hablad antes de confirmar. Cada envío completo sin solapes suma una estrella.",
+    "Elegir"
+  ],
+  [
+    3,
+    "Gran Premio del Paseo",
+    "2–6",
+    "55–83 s",
+    "Cinco pistas y tres vueltas con clima variable. Mantén el gas a rebufo para salir con impulso. Gana una carga extra si te descuelgas.",
+    "Mantén el gas o inclina el móvil hacia delante. Suelta o nivela en amarillo y da toques en curva. Elige una vez por vuelta entre nitro en recta y agarre en curva.",
+    "Botones"
+  ],
+  [
+    3,
+    "Copiloto de feria",
+    "4, 6, 8",
+    "84 s",
+    "Doce puestos en 84 segundos. Reunid más farolillos que las otras parejas en dos vueltas.",
+    "El piloto cambia de carril. El copiloto conoce el color y activa el imán. Duplica el acierto y en dorado lo triplica. Tras el sexto puesto cambiáis de papel.",
+    "Botones"
+  ],
+  [
+    3,
+    "Rally de sobremesa",
+    "2–8",
+    "2 min",
+    "Montad una pista entre tazas y tostadas. Cada tramo completado sin salir suma una galleta. Gana quien reúna más.",
+    "Vota una pieza y programa la marcha. La tostadora avanza una marcha y tras rápida vuelve a lenta. En dorado cuenta el último toque.",
+    "Elegir"
+  ],
+  [
+    3,
+    "Carritos cuesta abajo",
+    "2–6",
+    "60 s",
+    "Suma compras en el verde, rompe cajas y esquiva barreras. Los cereales absorben un golpe. Si pierdes por 3 o más, cada acierto suma un punto extra.",
+    "Palanca o inclinación. Mantén el freno hasta cruzar en amarillo. La leche exige más frenada. Suelta para romper cajas.",
+    "Movimiento"
+  ],
+  [
+    3,
+    "Relevo en chanclas",
+    "4, 6, 8",
+    "90 s",
+    "Dos equipos corren por la orilla. Gana quien llegue a 80 o lleve más distancia al cerrar el décimo tramo.",
+    "Elegid ruta, soltad en oro y atrapad tras el pase. Quien quede libre puede animar.",
+    "Botones"
+  ],
+  [
+    3,
+    "La última boya",
+    "2–8",
+    "80 s",
+    "Cruza entre boyas, encadena aciertos y salta las olas en una carrera de lanchas.",
+    "Usa palanca o inclinación. Salta una vez por tramo. Perder la ola cuesta una estrella. Cada tercer acierto seguido suma otra.",
+    "Botones"
+  ],
+  [
+    4,
+    "Camareros de vértigo",
+    "2–8",
+    "45 s",
+    "Una bandeja cruza el escenario. El grupo gana si sirve tres vasos. Una aceituna rueda hacia el borde más bajo.",
+    "Cada mitad del equipo levanta un lado al pulsar. Mantened la aceituna centrada y la bandeja estable medio segundo para servir.",
+    "Botones"
+  ],
+  [
+    4,
+    "De incógnito en la plaza",
+    "3–8",
+    "90 s",
+    "Entre doce turistas hay amigos camuflados. Suma un punto por visitar tu puesto y dos por identificar al guía secreto al final.",
+    "Recibes tu posición inicial y eliges destino entre cuatro puestos. Solo el guía sabe qué puesto cerrará en cada turno. Repasad los tres últimos cierres antes de acusar.",
+    "Elegir"
+  ],
+  [
+    4,
+    "¿Quién lleva el coro?",
+    "3–8",
+    "60 s",
+    "La tele presenta una banda. Una persona recibe una letra distinta. El grupo gana si descubre quién improvisaba.",
+    "Lee en privado tu estribillo, tararead juntos y vota. Sin micrófono.",
+    "Elegir"
+  ],
+  [
+    4,
+    "La foto de boda",
+    "3–8",
+    "45 s",
+    "Todos deben salir dentro del marco sin taparse. El fotógrafo cambia de objetivo tres veces. Se puntúa cada cara visible.",
+    "Dentro de cada pareja, elegid dos alturas visibles distintas. Desde la tercera foto cambia el encuadre.",
+    "Elegir"
+  ],
+  [
+    4,
+    "El director despistado",
+    "3–8",
+    "60 s",
+    "Real o Finta. Durante cinco compases el director intenta engañar a la orquesta.",
+    "El director elige en secreto y puede rectificar una vez. Predice antes del foco por dos puntos o responde después por uno.",
+    "Elegir"
+  ],
+  [
+    4,
+    "Paquete urgente",
+    "3–8",
+    "75 s",
+    "Un paquete virtual viaja por el sofá. El equipo debe completar ocho entregas antes de que cierre correos.",
+    "Pregunta quién encaja y toca su retrato. Puedes pedir otra pista. Quien recibe acepta o devuelve.",
+    "Elegir"
+  ],
+  [
+    5,
+    "Reto o brindis",
+    "3–12",
+    "3–5 min",
+    "Improvisa el reto de la tele con un personaje secreto. Los demás intentan descubrirlo. La última vuelta vale doble.",
+    "Interpreta el papel secreto y toca «Fin de escena». El público vota al rematar o a los seis segundos. Puedes pasar gratis al suplente.",
+    "Elegir"
+  ],
+  [
+    5,
+    "Chistes a quemarropa",
+    "3–12",
+    "3–5 min",
+    "Lee el chiste de tu móvil o inventa uno. El público vota y todos apostáis por la mayoría.",
+    "Pronostica si se reirá más de la mitad. El cómico abre las reacciones con «Ya he rematado». También se abren solas. Puedes pasar.",
+    "Elegir"
+  ],
+  [
+    5,
+    "Yo nunca exprés",
+    "3–12",
+    "3–5 min",
+    "Diez confesiones inocentes y votos secretos. Solo hay recuento y puntos con tres respuestas o más y sin unanimidad.",
+    "Responde o pasa. Apuesta por el número de síes, incluido el tuyo.",
+    "Elegir"
+  ],
+  [
+    6,
+    "Ruleta de medianoche",
+    "2–12",
+    "2–6 min",
+    "Ruleta europea de 0 a 36. Cada persona empieza con 1.000 fichas ficticias. Gana la última que conserve saldo.",
+    "Elige ficha y toca el tapete. Confirma para cerrar. Mínimo creciente, desde el sexto giro todo a una apuesta. Si falta saldo en mesa se completa el mínimo a un color al azar.",
+    "Puja"
+  ],
+  [
+    6,
+    "Slots de la suerte",
+    "2–12",
+    "1–2 min",
+    "Ocho fichas y cuatro rondas. Todos veis el mismo giro inicial. ¿Conservas la pareja o firmas un pacto secreto con la mesa?",
+    "Fija símbolos y gira los libres. Trío +8, pareja 0, distintos −2. Si firmas el pacto en su lugar, sumas 4 si acertáis el número de firmas, 1 si sobran y pierdes 2 si faltan.",
+    "Elegir"
+  ],
+  [
+    6,
+    "Veintiuno",
+    "2–12",
+    "1–2 min",
+    "Cuatro manos contra la banca. Empiezas con 16 fichas. Acércate más que la banca a 21 sin pasarte.",
+    "Pide o plántate. Con tus dos primeras cartas puedes doblar y recibir una última carta o retirarte una vez por partida y perder solo una ficha.",
+    "Elegir"
+  ],
+  [
+    4,
+    "¡Al huevo!",
+    "2–12",
+    "40 s",
+    "El primer huevo es de prueba. En las seis caídas siguientes, pulsa justo cuando toque la sartén. Cuanto más cerca de 0 ms, más puntos.",
+    "Pulsa al tocar la sartén. Adelantarse y retrasarse cuestan lo mismo.",
+    "Botones"
+  ],
+  [
+    6,
+    "Derbi de sofá",
+    "2–12",
+    "1–3 min",
+    "Cuatro caballos, cuatro carreras y 12 fichas de juego. Cambia tu pronóstico al ver quién sale en cabeza.",
+    "Elige caballo, apuesta de 1 a 3 fichas y confirma. Antes de la recta final elige victoria (×4) o top 2 (×2).",
+    "Puja"
+  ],
+  [
+    6,
+    "Bingo a gritos",
+    "2–12",
+    "2 min",
+    "El bombo gira y alguien está a una. Canta tus líneas y grita ¡Bingo! antes que el resto.",
+    "Toca la bola actual en tu cartón para ganar 2 fichas en lugar de 1. Pulsa Línea o Bingo cuando completes una fila o el cartón.",
+    "Botones"
+  ],
+  [
+    6,
+    "Dados de farol",
+    "2–12",
+    "1–3 min",
+    "Cinco rondas con dos dados secretos y 15 fichas. ¿Cuánto te fías de tus amigos?",
+    "Anuncia tu suma real o elige uno de dos faroles. Puedes defenderla en voz alta. Apuesta de 1 a 3 fichas y juzga a tu rival. Si fallas, tu rival gana 2 extra.",
+    "Elegir"
+  ],
+  [
+    7,
+    "Pose de leyenda",
+    "2–12",
+    "72 s",
+    "Un héroe exageradísimo, seis coreografías y una memoria en apuros. Mirad al héroe y repetid sus poses en orden.",
+    "Repite las poses en orden. Pulsa Deshacer o desliza a la izquierda sobre la serie. Cada acierto suma uno y una serie perfecta añade dos.",
+    "Botones"
+  ],
+  [
+    7,
+    "Galope estelar",
+    "2–12",
+    "72 s",
+    "Cruza el cañón en seis tramos a caballo. ¿Te arriesgas por el atajo o recargas aura? Gana quien sume más metros.",
+    "Elige ruta en secreto y pulsa Impulso cuando la estrella cruce el +8. El atajo da 32 m si vas solo y 13 si coincidís.",
+    "Botones"
+  ],
+  [
+    7,
+    "Duelo de auras",
+    "2–12",
+    "72 s",
+    "Anuncia un elemento y lanza tu ataque en secreto. Si ganas mintiendo, te llevas un punto extra.",
+    "Fuego vence a Hoja, Hoja a Agua y Agua a Fuego. Contra tu objetivo sumas 3 al ganar y 1 al empatar. Una victoria da 1 extra por farol y otro desde la segunda victoria seguida.",
+    "Elegir"
+  ],
+  [
+    0,
+    "La isla de oro",
+    "2–12",
+    "3–4 min",
+    "Subasta grupal de doce lotes. Compite por libre o forma hasta cuatro equipos con 30 monedas por isla. Cada trío de comida, viaje y hogar suma 6 puntos extra.",
+    "Aconseja con Pujemos o Déjalo. Cuenta la oferta más alta de tu equipo. Cada tercer lote es secreto. Solo paga quien gana y el resto recupera 2 monedas.",
+    "Puja"
+  ]
+]

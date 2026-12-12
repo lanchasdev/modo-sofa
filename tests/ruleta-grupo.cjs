@@ -1,0 +1,25 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+;(async()=>{const b=await chromium.launch({channel:'chrome'})
+try{
+ const tv=await b.newPage({viewport:{width:1280,height:720}})
+ const p=await b.newPage({viewport:{width:375,height:720},hasTouch:true,isMobile:true})
+ tv.setDefaultTimeout(18000)
+ await tv.goto('http://localhost:'+(process.env.PORT||3230)+'/sala?id=46')
+ await tv.click('#tv')
+ await tv.waitForSelector('#fill')
+ await p.goto(tv.url())
+ await p.fill('#name','Luis de prueba')
+ await p.press('#name','Enter')
+ await p.waitForSelector('.lobby')
+ for(let i=2;i<=12;i++){await tv.click('#bot');await tv.waitForSelector('.people>span:nth-child('+i+')')}
+ await tv.click('.start');await tv.waitForSelector('.rl-felt')
+ await p.tap('[data-v="red"]')
+ await p.tap('[data-a=lock1]')
+ for(const phase of ['bet','spin','result']){
+  await tv.waitForSelector('.rl-wheel[data-key="1'+phase+'"]')
+  assert.equal(await tv.locator('.rl-line').count(),12)
+  assert(await tv.evaluate(()=>document.querySelector('.rl-rank').getBoundingClientRect().bottom<=innerHeight))
+  console.log(phase, '· 12 saldos en pantalla')
+ }
+}finally{await b.close()}})()

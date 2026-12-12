@@ -1,0 +1,1174 @@
+{
+ "original": {
+  "mando": {
+   "transfer": 865547,
+   "median": 0.633,
+   "p95": 1.494,
+   "data": [
+    {
+     "id": 0,
+     "title": "Isla a martillazos",
+     "ms": 0.625
+    },
+    {
+     "id": 1,
+     "title": "Chiringuito a la deriva",
+     "ms": 0.365
+    },
+    {
+     "id": 2,
+     "title": "El último tren",
+     "ms": 1.028
+    },
+    {
+     "id": 3,
+     "title": "Gol de barrio",
+     "ms": 0.344
+    },
+    {
+     "id": 4,
+     "title": "Ni de coña",
+     "ms": 0.631
+    },
+    {
+     "id": 5,
+     "title": "Penalti de farol",
+     "ms": 1.083
+    },
+    {
+     "id": 6,
+     "title": "Festival a oscuras",
+     "ms": 0.528
+    },
+    {
+     "id": 7,
+     "title": "El cambio de turno",
+     "ms": 1.194
+    },
+    {
+     "id": 8,
+     "title": "El último ferry",
+     "ms": 1.458
+    },
+    {
+     "id": 9,
+     "title": "El último chiringuito",
+     "ms": 0.825
+    },
+    {
+     "id": 10,
+     "title": "Marea baja",
+     "ms": 0.9
+    },
+    {
+     "id": 11,
+     "title": "Misión verbena",
+     "ms": 1.903
+    },
+    {
+     "id": 12,
+     "title": "Museo de los horrores",
+     "ms": 0.636
+    },
+    {
+     "id": 13,
+     "title": "¿Antes o después?",
+     "ms": 0.767
+    },
+    {
+     "id": 14,
+     "title": "Obras a medianoche",
+     "ms": 1.122
+    },
+    {
+     "id": 15,
+     "title": "Viaje de fin de curso",
+     "ms": 0.503
+    },
+    {
+     "id": 16,
+     "title": "El crítico infiltrado",
+     "ms": 0.403
+    },
+    {
+     "id": 17,
+     "title": "Tándem de feria",
+     "ms": 0.2
+    },
+    {
+     "id": 18,
+     "title": "El piso de los colegas",
+     "ms": 1.044
+    },
+    {
+     "id": 19,
+     "title": "La caja del museo",
+     "ms": 1.014
+    },
+    {
+     "id": 20,
+     "title": "Aduana lunar",
+     "ms": 0.178
+    },
+    {
+     "id": 21,
+     "title": "Vestuario imposible",
+     "ms": 0.494
+    },
+    {
+     "id": 22,
+     "title": "Un píxel de más",
+     "ms": 1.256
+    },
+    {
+     "id": 23,
+     "title": "La grúa de peluches",
+     "ms": 0.163
+    },
+    {
+     "id": 24,
+     "title": "El parte del tiempo",
+     "ms": 1.378
+    },
+    {
+     "id": 25,
+     "title": "Vóley de azotea",
+     "ms": 0.156
+    },
+    {
+     "id": 26,
+     "title": "Doblaje de saldo",
+     "ms": 0.281
+    },
+    {
+     "id": 27,
+     "title": "El flan gigante",
+     "ms": 0.15
+    },
+    {
+     "id": 28,
+     "title": "El dial del grupo",
+     "ms": 1.15
+    },
+    {
+     "id": 29,
+     "title": "Patines y pintura",
+     "ms": 0.25
+    },
+    {
+     "id": 30,
+     "title": "La mudanza imposible",
+     "ms": 0.783
+    },
+    {
+     "id": 31,
+     "title": "Gran Premio del Paseo",
+     "ms": 0.314
+    },
+    {
+     "id": 32,
+     "title": "Copiloto de feria",
+     "ms": 0.186
+    },
+    {
+     "id": 33,
+     "title": "Rally de sobremesa",
+     "ms": 1.206
+    },
+    {
+     "id": 34,
+     "title": "Carritos cuesta abajo",
+     "ms": 0.156
+    },
+    {
+     "id": 35,
+     "title": "Relevo en chanclas",
+     "ms": 1.333
+    },
+    {
+     "id": 36,
+     "title": "La última boya",
+     "ms": 0.158
+    },
+    {
+     "id": 37,
+     "title": "Camareros de vértigo",
+     "ms": 0.133
+    },
+    {
+     "id": 38,
+     "title": "De incógnito en la plaza",
+     "ms": 1.594
+    },
+    {
+     "id": 39,
+     "title": "¿Quién lleva el coro?",
+     "ms": 1.494
+    },
+    {
+     "id": 40,
+     "title": "La foto de boda",
+     "ms": 1.492
+    },
+    {
+     "id": 41,
+     "title": "El director despistado",
+     "ms": 1.183
+    },
+    {
+     "id": 42,
+     "title": "Paquete urgente",
+     "ms": 1.125
+    },
+    {
+     "id": 43,
+     "title": "Reto o brindis",
+     "ms": 0.714
+    },
+    {
+     "id": 44,
+     "title": "Chistes a quemarropa",
+     "ms": 0.381
+    },
+    {
+     "id": 45,
+     "title": "Yo nunca exprés",
+     "ms": 0.336
+    },
+    {
+     "id": 46,
+     "title": "Ruleta de medianoche",
+     "ms": 0.778
+    },
+    {
+     "id": 47,
+     "title": "Slots de la suerte",
+     "ms": 0.633
+    },
+    {
+     "id": 48,
+     "title": "Veintiuno",
+     "ms": 0.325
+    },
+    {
+     "id": 49,
+     "title": "¡Al huevo!",
+     "ms": 0.25
+    },
+    {
+     "id": 50,
+     "title": "Derbi de sofá",
+     "ms": 1.019
+    },
+    {
+     "id": 51,
+     "title": "Bingo a gritos",
+     "ms": 0.767
+    },
+    {
+     "id": 52,
+     "title": "Dados de farol",
+     "ms": 0.239
+    },
+    {
+     "id": 53,
+     "title": "Pose de leyenda",
+     "ms": 0.344
+    },
+    {
+     "id": 54,
+     "title": "Galope estelar",
+     "ms": 0.942
+    },
+    {
+     "id": 55,
+     "title": "Duelo de auras",
+     "ms": 0.322
+    },
+    {
+     "id": 56,
+     "title": "La isla de oro",
+     "ms": 0.322
+    }
+   ]
+  },
+  "tv": {
+   "transfer": 865547,
+   "median": 0.894,
+   "p95": 2.058,
+   "data": [
+    {
+     "id": 0,
+     "title": "Isla a martillazos",
+     "ms": 0.622
+    },
+    {
+     "id": 1,
+     "title": "Chiringuito a la deriva",
+     "ms": 2.677
+    },
+    {
+     "id": 2,
+     "title": "El último tren",
+     "ms": 1.294
+    },
+    {
+     "id": 3,
+     "title": "Gol de barrio",
+     "ms": 2.058
+    },
+    {
+     "id": 4,
+     "title": "Ni de coña",
+     "ms": 0.411
+    },
+    {
+     "id": 5,
+     "title": "Penalti de farol",
+     "ms": 0.894
+    },
+    {
+     "id": 6,
+     "title": "Festival a oscuras",
+     "ms": 0.469
+    },
+    {
+     "id": 7,
+     "title": "El cambio de turno",
+     "ms": 1.056
+    },
+    {
+     "id": 8,
+     "title": "El último ferry",
+     "ms": 1.458
+    },
+    {
+     "id": 9,
+     "title": "El último chiringuito",
+     "ms": 0.525
+    },
+    {
+     "id": 10,
+     "title": "Marea baja",
+     "ms": 0.756
+    },
+    {
+     "id": 11,
+     "title": "Misión verbena",
+     "ms": 1.989
+    },
+    {
+     "id": 12,
+     "title": "Museo de los horrores",
+     "ms": 0.656
+    },
+    {
+     "id": 13,
+     "title": "¿Antes o después?",
+     "ms": 0.761
+    },
+    {
+     "id": 14,
+     "title": "Obras a medianoche",
+     "ms": 0.925
+    },
+    {
+     "id": 15,
+     "title": "Viaje de fin de curso",
+     "ms": 0.461
+    },
+    {
+     "id": 16,
+     "title": "El crítico infiltrado",
+     "ms": 0.272
+    },
+    {
+     "id": 17,
+     "title": "Tándem de feria",
+     "ms": 1.461
+    },
+    {
+     "id": 18,
+     "title": "El piso de los colegas",
+     "ms": 0.797
+    },
+    {
+     "id": 19,
+     "title": "La caja del museo",
+     "ms": 1.153
+    },
+    {
+     "id": 20,
+     "title": "Aduana lunar",
+     "ms": 1.358
+    },
+    {
+     "id": 21,
+     "title": "Vestuario imposible",
+     "ms": 0.403
+    },
+    {
+     "id": 22,
+     "title": "Un píxel de más",
+     "ms": 1.236
+    },
+    {
+     "id": 23,
+     "title": "La grúa de peluches",
+     "ms": 3.437
+    },
+    {
+     "id": 24,
+     "title": "El parte del tiempo",
+     "ms": 0.808
+    },
+    {
+     "id": 25,
+     "title": "Vóley de azotea",
+     "ms": 1.936
+    },
+    {
+     "id": 26,
+     "title": "Doblaje de saldo",
+     "ms": 0.289
+    },
+    {
+     "id": 27,
+     "title": "El flan gigante",
+     "ms": 0.747
+    },
+    {
+     "id": 28,
+     "title": "El dial del grupo",
+     "ms": 1.061
+    },
+    {
+     "id": 29,
+     "title": "Patines y pintura",
+     "ms": 1.575
+    },
+    {
+     "id": 30,
+     "title": "La mudanza imposible",
+     "ms": 0.642
+    },
+    {
+     "id": 31,
+     "title": "Gran Premio del Paseo",
+     "ms": 1.453
+    },
+    {
+     "id": 32,
+     "title": "Copiloto de feria",
+     "ms": 1.45
+    },
+    {
+     "id": 33,
+     "title": "Rally de sobremesa",
+     "ms": 1.178
+    },
+    {
+     "id": 34,
+     "title": "Carritos cuesta abajo",
+     "ms": 1.147
+    },
+    {
+     "id": 35,
+     "title": "Relevo en chanclas",
+     "ms": 1.236
+    },
+    {
+     "id": 36,
+     "title": "La última boya",
+     "ms": 1.014
+    },
+    {
+     "id": 37,
+     "title": "Camareros de vértigo",
+     "ms": 1.008
+    },
+    {
+     "id": 38,
+     "title": "De incógnito en la plaza",
+     "ms": 1.339
+    },
+    {
+     "id": 39,
+     "title": "¿Quién lleva el coro?",
+     "ms": 1.344
+    },
+    {
+     "id": 40,
+     "title": "La foto de boda",
+     "ms": 1.294
+    },
+    {
+     "id": 41,
+     "title": "El director despistado",
+     "ms": 1.156
+    },
+    {
+     "id": 42,
+     "title": "Paquete urgente",
+     "ms": 1.181
+    },
+    {
+     "id": 43,
+     "title": "Reto o brindis",
+     "ms": 0.336
+    },
+    {
+     "id": 44,
+     "title": "Chistes a quemarropa",
+     "ms": 0.303
+    },
+    {
+     "id": 45,
+     "title": "Yo nunca exprés",
+     "ms": 0.294
+    },
+    {
+     "id": 46,
+     "title": "Ruleta de medianoche",
+     "ms": 0.814
+    },
+    {
+     "id": 47,
+     "title": "Slots de la suerte",
+     "ms": 0.303
+    },
+    {
+     "id": 48,
+     "title": "Veintiuno",
+     "ms": 0.269
+    },
+    {
+     "id": 49,
+     "title": "¡Al huevo!",
+     "ms": 0.269
+    },
+    {
+     "id": 50,
+     "title": "Derbi de sofá",
+     "ms": 0.831
+    },
+    {
+     "id": 51,
+     "title": "Bingo a gritos",
+     "ms": 0.647
+    },
+    {
+     "id": 52,
+     "title": "Dados de farol",
+     "ms": 0.217
+    },
+    {
+     "id": 53,
+     "title": "Pose de leyenda",
+     "ms": 0.303
+    },
+    {
+     "id": 54,
+     "title": "Galope estelar",
+     "ms": 1.156
+    },
+    {
+     "id": 55,
+     "title": "Duelo de auras",
+     "ms": 0.322
+    },
+    {
+     "id": 56,
+     "title": "La isla de oro",
+     "ms": 0.258
+    }
+   ]
+  }
+ },
+ "actual": {
+  "mando": {
+   "transfer": 379692,
+   "median": 0.478,
+   "p95": 1.525,
+   "data": [
+    {
+     "id": 0,
+     "title": "Isla a martillazos",
+     "ms": 0.511
+    },
+    {
+     "id": 1,
+     "title": "Chiringuito a la deriva",
+     "ms": 0.355
+    },
+    {
+     "id": 2,
+     "title": "El último tren",
+     "ms": 1.036
+    },
+    {
+     "id": 3,
+     "title": "Gol de barrio",
+     "ms": 0.261
+    },
+    {
+     "id": 4,
+     "title": "Ni de coña",
+     "ms": 0.428
+    },
+    {
+     "id": 5,
+     "title": "Penalti de farol",
+     "ms": 0.881
+    },
+    {
+     "id": 6,
+     "title": "Festival a oscuras",
+     "ms": 0.622
+    },
+    {
+     "id": 7,
+     "title": "El cambio de turno",
+     "ms": 1.186
+    },
+    {
+     "id": 8,
+     "title": "El último ferry",
+     "ms": 1.372
+    },
+    {
+     "id": 9,
+     "title": "El último chiringuito",
+     "ms": 0.833
+    },
+    {
+     "id": 10,
+     "title": "Marea baja",
+     "ms": 0.922
+    },
+    {
+     "id": 11,
+     "title": "Misión verbena",
+     "ms": 1.783
+    },
+    {
+     "id": 12,
+     "title": "Museo de los horrores",
+     "ms": 0.478
+    },
+    {
+     "id": 13,
+     "title": "¿Antes o después?",
+     "ms": 0.7
+    },
+    {
+     "id": 14,
+     "title": "Obras a medianoche",
+     "ms": 0.964
+    },
+    {
+     "id": 15,
+     "title": "Viaje de fin de curso",
+     "ms": 0.708
+    },
+    {
+     "id": 16,
+     "title": "El crítico infiltrado",
+     "ms": 0.278
+    },
+    {
+     "id": 17,
+     "title": "Tándem de feria",
+     "ms": 0.192
+    },
+    {
+     "id": 18,
+     "title": "El piso de los colegas",
+     "ms": 1.003
+    },
+    {
+     "id": 19,
+     "title": "La caja del museo",
+     "ms": 0.947
+    },
+    {
+     "id": 20,
+     "title": "Aduana lunar",
+     "ms": 0.206
+    },
+    {
+     "id": 21,
+     "title": "Vestuario imposible",
+     "ms": 0.486
+    },
+    {
+     "id": 22,
+     "title": "Un píxel de más",
+     "ms": 1.206
+    },
+    {
+     "id": 23,
+     "title": "La grúa de peluches",
+     "ms": 0.153
+    },
+    {
+     "id": 24,
+     "title": "El parte del tiempo",
+     "ms": 1.325
+    },
+    {
+     "id": 25,
+     "title": "Vóley de azotea",
+     "ms": 0.15
+    },
+    {
+     "id": 26,
+     "title": "Doblaje de saldo",
+     "ms": 0.253
+    },
+    {
+     "id": 27,
+     "title": "El flan gigante",
+     "ms": 0.119
+    },
+    {
+     "id": 28,
+     "title": "El dial del grupo",
+     "ms": 1.375
+    },
+    {
+     "id": 29,
+     "title": "Patines y pintura",
+     "ms": 0.433
+    },
+    {
+     "id": 30,
+     "title": "La mudanza imposible",
+     "ms": 0.781
+    },
+    {
+     "id": 31,
+     "title": "Gran Premio del Paseo",
+     "ms": 0.303
+    },
+    {
+     "id": 32,
+     "title": "Copiloto de feria",
+     "ms": 0.119
+    },
+    {
+     "id": 33,
+     "title": "Rally de sobremesa",
+     "ms": 0.942
+    },
+    {
+     "id": 34,
+     "title": "Carritos cuesta abajo",
+     "ms": 0.167
+    },
+    {
+     "id": 35,
+     "title": "Relevo en chanclas",
+     "ms": 1.147
+    },
+    {
+     "id": 36,
+     "title": "La última boya",
+     "ms": 0.103
+    },
+    {
+     "id": 37,
+     "title": "Camareros de vértigo",
+     "ms": 0.114
+    },
+    {
+     "id": 38,
+     "title": "De incógnito en la plaza",
+     "ms": 1.644
+    },
+    {
+     "id": 39,
+     "title": "¿Quién lleva el coro?",
+     "ms": 1.525
+    },
+    {
+     "id": 40,
+     "title": "La foto de boda",
+     "ms": 1.336
+    },
+    {
+     "id": 41,
+     "title": "El director despistado",
+     "ms": 1.003
+    },
+    {
+     "id": 42,
+     "title": "Paquete urgente",
+     "ms": 1.35
+    },
+    {
+     "id": 43,
+     "title": "Reto o brindis",
+     "ms": 0.286
+    },
+    {
+     "id": 44,
+     "title": "Chistes a quemarropa",
+     "ms": 0.311
+    },
+    {
+     "id": 45,
+     "title": "Yo nunca exprés",
+     "ms": 0.186
+    },
+    {
+     "id": 46,
+     "title": "Ruleta de medianoche",
+     "ms": 0.622
+    },
+    {
+     "id": 47,
+     "title": "Slots de la suerte",
+     "ms": 0.328
+    },
+    {
+     "id": 48,
+     "title": "Veintiuno",
+     "ms": 0.389
+    },
+    {
+     "id": 49,
+     "title": "¡Al huevo!",
+     "ms": 0.292
+    },
+    {
+     "id": 50,
+     "title": "Derbi de sofá",
+     "ms": 0.603
+    },
+    {
+     "id": 51,
+     "title": "Bingo a gritos",
+     "ms": 0.339
+    },
+    {
+     "id": 52,
+     "title": "Dados de farol",
+     "ms": 0.308
+    },
+    {
+     "id": 53,
+     "title": "Pose de leyenda",
+     "ms": 0.314
+    },
+    {
+     "id": 54,
+     "title": "Galope estelar",
+     "ms": 0.094
+    },
+    {
+     "id": 55,
+     "title": "Duelo de auras",
+     "ms": 0.353
+    },
+    {
+     "id": 56,
+     "title": "La isla de oro",
+     "ms": 0.256
+    }
+   ]
+  },
+  "tv": {
+   "transfer": 379692,
+   "median": 0.814,
+   "p95": 1.997,
+   "data": [
+    {
+     "id": 0,
+     "title": "Isla a martillazos",
+     "ms": 0.514
+    },
+    {
+     "id": 1,
+     "title": "Chiringuito a la deriva",
+     "ms": 2.416
+    },
+    {
+     "id": 2,
+     "title": "El último tren",
+     "ms": 1.278
+    },
+    {
+     "id": 3,
+     "title": "Gol de barrio",
+     "ms": 1.956
+    },
+    {
+     "id": 4,
+     "title": "Ni de coña",
+     "ms": 0.403
+    },
+    {
+     "id": 5,
+     "title": "Penalti de farol",
+     "ms": 0.806
+    },
+    {
+     "id": 6,
+     "title": "Festival a oscuras",
+     "ms": 0.561
+    },
+    {
+     "id": 7,
+     "title": "El cambio de turno",
+     "ms": 0.997
+    },
+    {
+     "id": 8,
+     "title": "El último ferry",
+     "ms": 1.433
+    },
+    {
+     "id": 9,
+     "title": "El último chiringuito",
+     "ms": 0.619
+    },
+    {
+     "id": 10,
+     "title": "Marea baja",
+     "ms": 0.633
+    },
+    {
+     "id": 11,
+     "title": "Misión verbena",
+     "ms": 1.839
+    },
+    {
+     "id": 12,
+     "title": "Museo de los horrores",
+     "ms": 0.533
+    },
+    {
+     "id": 13,
+     "title": "¿Antes o después?",
+     "ms": 0.814
+    },
+    {
+     "id": 14,
+     "title": "Obras a medianoche",
+     "ms": 0.881
+    },
+    {
+     "id": 15,
+     "title": "Viaje de fin de curso",
+     "ms": 0.456
+    },
+    {
+     "id": 16,
+     "title": "El crítico infiltrado",
+     "ms": 0.264
+    },
+    {
+     "id": 17,
+     "title": "Tándem de feria",
+     "ms": 1.431
+    },
+    {
+     "id": 18,
+     "title": "El piso de los colegas",
+     "ms": 0.944
+    },
+    {
+     "id": 19,
+     "title": "La caja del museo",
+     "ms": 1.039
+    },
+    {
+     "id": 20,
+     "title": "Aduana lunar",
+     "ms": 1.181
+    },
+    {
+     "id": 21,
+     "title": "Vestuario imposible",
+     "ms": 0.575
+    },
+    {
+     "id": 22,
+     "title": "Un píxel de más",
+     "ms": 1.125
+    },
+    {
+     "id": 23,
+     "title": "La grúa de peluches",
+     "ms": 3.46
+    },
+    {
+     "id": 24,
+     "title": "El parte del tiempo",
+     "ms": 0.903
+    },
+    {
+     "id": 25,
+     "title": "Vóley de azotea",
+     "ms": 1.997
+    },
+    {
+     "id": 26,
+     "title": "Doblaje de saldo",
+     "ms": 0.261
+    },
+    {
+     "id": 27,
+     "title": "El flan gigante",
+     "ms": 0.753
+    },
+    {
+     "id": 28,
+     "title": "El dial del grupo",
+     "ms": 1.261
+    },
+    {
+     "id": 29,
+     "title": "Patines y pintura",
+     "ms": 1.289
+    },
+    {
+     "id": 30,
+     "title": "La mudanza imposible",
+     "ms": 0.775
+    },
+    {
+     "id": 31,
+     "title": "Gran Premio del Paseo",
+     "ms": 1.319
+    },
+    {
+     "id": 32,
+     "title": "Copiloto de feria",
+     "ms": 1.194
+    },
+    {
+     "id": 33,
+     "title": "Rally de sobremesa",
+     "ms": 1.183
+    },
+    {
+     "id": 34,
+     "title": "Carritos cuesta abajo",
+     "ms": 1.192
+    },
+    {
+     "id": 35,
+     "title": "Relevo en chanclas",
+     "ms": 1.183
+    },
+    {
+     "id": 36,
+     "title": "La última boya",
+     "ms": 0.806
+    },
+    {
+     "id": 37,
+     "title": "Camareros de vértigo",
+     "ms": 1.033
+    },
+    {
+     "id": 38,
+     "title": "De incógnito en la plaza",
+     "ms": 1.369
+    },
+    {
+     "id": 39,
+     "title": "¿Quién lleva el coro?",
+     "ms": 1.308
+    },
+    {
+     "id": 40,
+     "title": "La foto de boda",
+     "ms": 1.281
+    },
+    {
+     "id": 41,
+     "title": "El director despistado",
+     "ms": 1.283
+    },
+    {
+     "id": 42,
+     "title": "Paquete urgente",
+     "ms": 1.219
+    },
+    {
+     "id": 43,
+     "title": "Reto o brindis",
+     "ms": 0.239
+    },
+    {
+     "id": 44,
+     "title": "Chistes a quemarropa",
+     "ms": 0.242
+    },
+    {
+     "id": 45,
+     "title": "Yo nunca exprés",
+     "ms": 0.169
+    },
+    {
+     "id": 46,
+     "title": "Ruleta de medianoche",
+     "ms": 0.439
+    },
+    {
+     "id": 47,
+     "title": "Slots de la suerte",
+     "ms": 0.372
+    },
+    {
+     "id": 48,
+     "title": "Veintiuno",
+     "ms": 0.525
+    },
+    {
+     "id": 49,
+     "title": "¡Al huevo!",
+     "ms": 0.275
+    },
+    {
+     "id": 50,
+     "title": "Derbi de sofá",
+     "ms": 0.472
+    },
+    {
+     "id": 51,
+     "title": "Bingo a gritos",
+     "ms": 0.311
+    },
+    {
+     "id": 52,
+     "title": "Dados de farol",
+     "ms": 0.167
+    },
+    {
+     "id": 53,
+     "title": "Pose de leyenda",
+     "ms": 0.242
+    },
+    {
+     "id": 54,
+     "title": "Galope estelar",
+     "ms": 0.033
+    },
+    {
+     "id": 55,
+     "title": "Duelo de auras",
+     "ms": 0.289
+    },
+    {
+     "id": 56,
+     "title": "La isla de oro",
+     "ms": 0.253
+    }
+   ]
+  }
+ }
+}

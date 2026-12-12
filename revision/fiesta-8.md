@@ -1,0 +1,7 @@
+# Equipo 8 · 26 · Doblaje de saldo
+
+- Fusionar en puzles.js desde el comentario «Dos remates de la escena» hasta antes de const topics, sustituyendo modules[26]. Añadir el bloque final de puzles.css desde «mesa de mezclas» y los campos 3–5 de games.json[26]. Test opcional en tests/mejora8.cjs.
+- Se mantienen las seis tiras y cuatro rondas. Hay 90 remates nuevos, dos opciones temáticas y un comodín por mano. Cambiar remates una vez por ronda conserva el inicio. Dedicar recorre los nombres de sala y vuelve a desactivarse. Natural, Secreto, Drama y Musical cambian el texto y la interpretación visual. Sin texto libre ni síntesis de voz.
+- Confirmar y votar una frase ajena. Un punto por voto. La tele destaca las frases por turnos y muestra todas juntas. Se revelan firmas y votos durante ocho segundos, con rotación entre ganadoras en caso de empate. En grupos de siete o más se omite la tabla acumulada de la tele durante esta pantalla para dejar espacio a las frases. En móviles pequeños puede hacer falta desplazar.
+- Pasaron node tests/puzles.cjs y node tests/puzles-formatos.cjs (320×568, 844×390 y 1366×768). Con PORT=3548 node server.cjs pasó PORT=3548 node tests/mejora8.cjs en Chrome con un mando táctil 375×812 y nueve bots. Se probaron privacidad, cambio único, cierre, bloqueo de autovoto y triple empate. Servidor detenido.
+- Sin cambios necesarios en sala.js ni en API, sonido, dependencias o recursos. Capturas a cargo de integración.

@@ -1,0 +1,74 @@
+.db-box{background:radial-gradient(ellipse at 30% 10%,#304b4b,#10242e 75%);border:1px solid #f5ca8280;border-radius:20px;padding:clamp(8px,1.3vw,20px);color:#fff3dc;font-variant-numeric:tabular-nums;text-align:center}
+.db-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:2%;align-items:center}
+.db-grid>div{min-width:0}
+.db-head,.db-rank>div{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.db-head,.db-foot,.db-rank strong{color:#ffdc87;font-weight:bold}
+.db-head{font-size:clamp(14px,1.6vw,22px)}
+.db-box h2{font:bold italic clamp(23px,3vw,42px)/1.1 Georgia,serif;color:#fff4cc;margin:7px 0 12px}
+.db-box svg.db-art{width:100%;height:auto;max-height:49vh;border-radius:14px;margin:0 auto 8px;display:block}
+.db-rank{display:grid;gap:4px}
+.db-rank>div{background:#071922a6;border:1px solid transparent;border-radius:9px;padding:6px 9px;font-size:clamp(13px,1.27vw,20px)}
+.db-rank .db-me{border-color:#ffdc87}
+.db-rank b{overflow:hidden;text-overflow:ellipsis;text-align:left;white-space:nowrap;flex:1}
+.db-rank span{color:#c3efde}
+.db-info,.db-foot{font-size:clamp(13px,1.1vw,17px);margin-top:8px;text-wrap:pretty}
+.db-controls,.db-controls>div{display:grid;gap:6px}
+.db-controls{margin:auto;max-width:510px;font-weight:bold}
+.db-controls>div:not(.db-slip){grid-template-columns:repeat(2,1fr)}
+.db-bet .db-controls>div:nth-child(2){grid-template-columns:repeat(3,1fr)}
+.db-controls button{font-size:clamp(14px,1.3vw,18px);padding:6px 2px;color:var(--ink);background:#081b23;min-height:44px;border:2px solid var(--ink);border-radius:11px}
+.db-controls button[aria-pressed=true]{color:#10202a;background:var(--ink)}
+.db-controls button:active{transform:translateY(2px)}
+.db-live .db-horse{transition:transform .11s linear}
+.db-dust{opacity:0}
+.db-live .db-body{animation:db-hop .34s ease-in-out var(--delay) infinite alternate}
+.db-live .db-leg{animation:db-gallop .17s ease-in-out var(--delay) infinite alternate}
+.db-live :is(.db-l1,.db-l2){animation-direction:alternate-reverse}
+.db-live .db-dust{animation:db-trail .5s linear var(--delay) infinite}
+@keyframes db-hop{to{transform:translateY(-4px) rotate(-4deg)}}
+@keyframes db-gallop{from{transform:rotate(-36deg)}to{transform:rotate(38deg)}}
+@keyframes db-trail{from{opacity:.9}to{opacity:0;transform:translate(-28px,-10px)}}
+@media(max-width:780px){.db-grid{grid-template-columns:1fr;gap:10px}.db-box h2{margin:5px 0}.db-rank>div{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.db-live .db-horse *{animation:none}}
+.db-controls .db-lock{color:#281528;background:linear-gradient(#fff0ac,#efb863);border-color:#ffdc87}
+.db-lock:disabled{opacity:.7}
+.db-controls button:focus-visible{outline:3px solid white;outline-offset:2px}
+.db-slip{background:linear-gradient(120deg,#ffedb9,#f8d089);color:#381f29;border-radius:6px;padding:6px;font-weight:850;font-size:clamp(15px,1.45vw,22px);border-inline:4px dotted #86583b;margin:0 auto 4px;max-width:510px}
+.db-result .db-slip{animation:db-pay .32s ease-out}
+@keyframes db-pay{from{transform:translateY(6px) rotate(2deg);opacity:.5}}
+.db-rail{overflow:hidden;height:5px;border-radius:6px;background:#091921;margin:0 0 9px}
+.db-rail i{display:block;height:100%;background:linear-gradient(90deg,#ffad61,#fff0a5);transform-origin:left;transition:transform .12s linear}
+.db-live .db-body{animation-duration:.18s}
+.db-sprint .db-body,.db-sprint .db-leg{animation-duration:.14s}
+.db-sprint .db-dust{animation-duration:.34s}
+.db-live .db-pointer{animation:db-follow .45s ease-in-out infinite alternate}
+@keyframes db-follow{to{transform:translateX(-7px)}}
+.db-bet .db-rail{display:none}
+@media(max-width:780px){
+ .db-grid,.db-private .db-grid{grid-template-columns:100%}
+ .db-controls button{min-height:48px}
+}
+@media(max-height:680px){
+ .game .db-private.db-bet svg.db-art{max-height:19dvh;margin-bottom:4px}
+ .db-private h2{font-size:20px;margin:3px auto}
+ .db-private .db-controls button{min-height:44px}
+ .db-rank>div{padding-block:3px}
+}
+@media(orientation:landscape) and (max-height:500px){
+ .db-private .db-main{display:grid;grid-template-columns:42% 1fr;gap:4px 12px;align-items:center}
+ .db-private .db-grid{grid-template-columns:100%}
+ .db-private h2{grid-area:1/1}
+ .db-private .db-course{grid-area:2/1}
+ .db-private .db-window{grid-area:1/2/3}
+ .game .db-private.db-bet svg.db-art{max-height:40dvh}
+ .db-private .db-info{margin-top:4px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .db-live .db-horse,.db-rail i{transition:none}
+ .db-result .db-slip,.db-live .db-pointer{animation:none}
+}
+@media(max-height:680px) and (orientation:portrait){
+ .game .db-private.db-bet svg.db-art{max-height:21dvh!important}
+}
+.game .db-options .db-now{display:block;color:inherit;text-transform:none;letter-spacing:normal;font-size:.92em;line-height:1.25;font-weight:650;margin-top:3px;border-top:1px dashed currentColor;padding-top:2px;pointer-events:none}
+.db-options button{min-height:60px}

@@ -1,0 +1,45 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+const base='http://localhost:'+(process.env.PORT||3230)
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+  const tv=await b.newPage(),phone=await b.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true})
+  const errors=[]
+  for(const p of [tv,phone]){
+   p.setDefaultTimeout(5000)
+   p.on('pageerror',e=>{errors.push(e);console.error(e)})
+  }
+  await tv.goto(base)
+  for(const width of [320,375,390,412,480,741,1024,1366]){
+   await tv.setViewportSize({width,height:768})
+   console.log(width,await tv.locator('header').evaluate(el=>[el.offsetHeight,el.scrollWidth]))
+  }
+  await tv.click('#wireless')
+  await tv.selectOption('#tvGame','31')
+  await tv.screenshot({path:'/tmp/sofa-tv.png'})
+  await tv.click('#tvStart')
+  await tv.waitForSelector('#fullTV')
+  assert.equal(await tv.inputValue('#choose'),'31')
+  await tv.click('#fullTV')
+  await tv.waitForFunction(()=>!!document.fullscreenElement)
+  await tv.click('#fullTV')
+  await tv.waitForFunction(()=>!document.fullscreenElement)
+  const link=await tv.getAttribute('.invite a','href')
+  console.log(link)
+  await phone.goto(link)
+  await phone.fill('#name','Sofá')
+  await phone.press('#name','Enter')
+  await phone.waitForSelector('.people .me')
+  assert.equal(await phone.isVisible('#fullTV'),false)
+  await tv.reload()
+  await tv.waitForSelector('#fullTV')
+  assert.equal(await tv.getAttribute('.invite a','href'),link)
+  await tv.click('#fill')
+  await tv.click('.start:enabled')
+  await tv.waitForSelector('.game')
+  await tv.waitForTimeout(1200)
+  await tv.screenshot({path:'/tmp/sofa-partida.png'})
+  assert.deepEqual(errors,[])
+ }finally{await b.close()}
+})()
