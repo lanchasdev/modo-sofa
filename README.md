@@ -15,15 +15,25 @@ npm ci --omit=dev
 npm start
 ```
 
-Abre [Modo Sofá en el ordenador](http://localhost:3230) y deja la terminal abierta. La primera instalación requiere internet. Para jugar en la misma red basta con que los móviles puedan conectarse al ordenador. GitHub aloja los archivos. Para jugar desde casas diferentes haría falta alojar el servidor de partidas.
+Abre [Modo Sofá en el ordenador](http://localhost:3230) y deja la terminal abierta. La primera instalación requiere internet. Para jugar en la misma red basta con que los móviles puedan conectarse al ordenador. Para jugar sin instalar nada o desde casas diferentes, [aloja el servidor en internet](#alojar-en-internet).
+
+## Alojar en internet
+
+[![Publicar en Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/lanchasdev/modo-sofa)
+
+El archivo `render.yaml` prepara un servicio gratuito de [Render](https://render.com/docs/free) en Fráncfort. Pulsa el botón, entra en tu cuenta y confirma. Al terminar tendrás una dirección HTTPS para abrir en el ordenador o la tele, y el QR funcionará con wifi o datos móviles. Cada cambio en `main` vuelve a publicar el servicio y corta las partidas en curso.
+
+El servicio gratuito se duerme tras 15 minutos sin uso y tarda alrededor de un minuto en despertar. Las salas se guardan en memoria y se pierden al dormirse o reiniciar. Usa una sola instancia, porque cada una tendría sus propias salas.
+
+En otro alojamiento con Node.js 22 y WebSocket, ejecuta `npm ci --omit=dev` y `npm start` con `SOFA_URL` igual a la dirección pública, por ejemplo `SOFA_URL=https://sofa.example.org`. También sirve en Render si añades un dominio propio. Para comprobarlo usa `node tests/nube.cjs`.
 
 ## Conectar los mandos
 
 1. Elige un juego y pulsa **Jugar**. En un ordenador conectado a la tele, elige **Usar esta pantalla como tele**. Para jugar sin tele escribe tu nombre y pulsa **Crear sala y jugar**.
-2. Conecta todos los dispositivos a la misma wifi. Escanea el QR con la cámara o abre la dirección que aparece bajo él y usa el código de cinco caracteres. Si cambia la IP del ordenador, crea una sala nueva. Algunas redes de invitados aíslan los dispositivos.
+2. En casa, conecta todos los dispositivos a la misma wifi. Escanea el QR con la cámara o abre la dirección que aparece bajo él y usa el código de cinco caracteres. Si cambia la IP del ordenador, crea una sala nueva. Algunas redes de invitados aíslan los dispositivos.
 3. La pantalla anfitriona y el primer móvil conectado pueden elegir juego, rellenar huecos con bots y empezar. Las pistas y pujas privadas se muestran en el teléfono correspondiente. El botón ♫ activa efectos de sonido en ese dispositivo.
 4. Si se desconecta un jugador, un bot ocupa su puesto después de seis segundos. Recarga en la misma pestaña para recuperar el asiento. Elige **Sala** para cancelar una ronda o **Elegir otro juego** al terminar.
-5. Deja encendido el ordenador con el servidor en marcha. Ctrl+C en su terminal lo detiene. Las partidas se guardan en memoria y se pierden al reiniciar. Servicio para una red local de confianza, sin cuentas ni alojamiento público.
+5. Deja encendido el ordenador con el servidor en marcha. Ctrl+C en su terminal lo detiene. Las partidas se guardan en memoria y se pierden al reiniciar. No hay cuentas. Quien tenga el código puede entrar en la sala.
 
 ## Cuaderno de pruebas
 

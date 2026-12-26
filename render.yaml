@@ -1,0 +1,14 @@
+# Las salas viven en memoria: mantener una sola instancia.
+services:
+  - type: web
+    name: modo-sofa
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
