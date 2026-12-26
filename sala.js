@@ -215,9 +215,9 @@ function groupChoices(){
  return oro.options(state)+hint+pair
 }
 function lobby(){
- const {id,players,p,url,admin,ready}=state,game=games[id]
+ const {id,players,p,url,online,admin,ready}=state,game=games[id]
  const link=url+'/sala?code='+code
- return `<div class="lobby"><div class="panel invite"><small>Escanea en la misma wifi</small><img src="/qr?code=${code}" alt="QR para entrar a la sala"><strong>${code}</strong><a href="${link}" target="_blank">${url}/sala</a><p>Entra con el código o comparte el enlace.</p><button id="copy">Copiar enlace</button></div>
+ return `<div class="lobby"><div class="panel invite"><small>${online?'Escanea con la cámara':'Escanea en la misma wifi'}</small><img src="/qr?code=${code}" alt="QR para entrar a la sala"><strong>${code}</strong><a href="${link}" target="_blank">${url}/sala</a><p>Entra con el código o comparte el enlace.</p><button id="copy">Copiar enlace</button></div>
  <div class="panel"><div class="lobby-title">${state.party?packArt(state.party):cover}<div><small>${state.party?sesiones.group(state.party)+' jugadores · '+lengthName(state.party):game[2]+' jugadores · '+game[3]}</small><h1>${state.party?packName(state.party):game[1]}</h1></div></div><p>${state.party?sesiones.packs[state.party]?.info||'Vota desde el móvil al final de cada ronda. El juego más votado empieza a los 18 segundos. Suma puntos según tu puesto.':game[4]}</p>
  ${admin?'<select id="format" aria-label="Modo de partida">'+partyOptions()+'</select>':''}
  ${admin&&!state.party?'<select id="choose" aria-label="Cambiar juego">'+games.map((x,j)=>'<option value="'+j+'" '+(j===id?'selected':'')+'>'+x[1]+' · '+x[2]+'</option>').sort().join('')+'</select>':''}

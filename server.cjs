@@ -7,7 +7,10 @@ const port=Number(process.env.PORT||3230)
 const localIP=()=>Object.values(os.networkInterfaces()).flat().find(i=>!i.internal&&i.family==='IPv4'&&/^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(i.address))?.address||'localhost'
 const secure=!!(process.env.SOFA_CERT&&process.env.SOFA_KEY)
 const protocol=secure?'https':'http'
-const base=()=>`${protocol}://${process.env.SOFA_HOST||localIP()}:${port}`
+// En un alojamiento, el proxy pone el HTTPS y la dirección pública. Render define RENDER_EXTERNAL_URL.
+const publicURL=(process.env.SOFA_URL||process.env.RENDER_EXTERNAL_URL||'').replace(/\/+$/,'')
+const outside=publicURL?new URL(publicURL).protocol.slice(0,-1):protocol
+const base=()=>publicURL||`${protocol}://${process.env.SOFA_HOST||localIP()}:${port}`
 const rooms=new Map()
 const files=new Set('mando.js mando.css oro.js oro-vista.js oro.css anime.js anime.css galope.js galope.css musica.js rueda.js rueda.css ruleta.js ruleta.css derbi.js derbi.css bingo.js bingo.css dados.js dados.css previa.js previa.css casino.js casino.css sesiones.js portadas.js avatares.css avatares.js podio.css podio.js torneo.css revision.html index.html sofa.css filas.js ficha.js datos.js sofa.js sala.html sonido.js sala.css accion.css fiesta.css puzles.css subastas.css sala.js games.json subastas.js accion.js fiesta.js puzles.js'.split(' '))
 // Los archivos de texto se comprimen una vez por versión, fuera del hilo de juego.
@@ -62,7 +65,7 @@ const serve=async(req,res)=>{
 const server=secure?require('node:https').createServer({
  cert:fs.readFileSync(process.env.SOFA_CERT),key:fs.readFileSync(process.env.SOFA_KEY)
 },serve):http.createServer(serve)
-const hub=new WebSocketServer({server,path:'/ws',maxPayload:2048,verifyClient:({origin,req})=>!origin||origin===protocol+'://'+req.headers.host})
+const hub=new WebSocketServer({server,path:'/ws',maxPayload:2048,verifyClient:({origin,req})=>!origin||origin===outside+'://'+req.headers.host})
 function send(ws,data){if(ws.readyState===1&&ws.bufferedAmount<100000)ws.send(JSON.stringify(data))}
 function valid(id){return Number.isInteger(id)&&id>=0&&id<games.length}
 const sobremesa=require('./sobremesa.cjs')
@@ -74,7 +77,7 @@ function clean(name){return String(name||'').replace(/[^\p{L}\p{N} _-]/gu,'').tr
 function tell(ws,error){send(ws,{error})}
 function enough(r){return allowed(r.id,r.seats.length)&&(r.id!==56||r.seats.length>=2*(r.groups||0))}
 function info(r){
- return {groups:r.groups||0,party:r.party||0,tv:!!r.tv?.ws,analog:true,code:r.code,url:base(),id:r.id,phase:r.phase,players:r.seats.map(s=>({name:s.name,avatar:s.avatar,prepared:!!s.prepared,bot:s.bot,online:!!s.ws})),ready:r.party?sesiones.ready(r.party,r.seats.length):enough(r)}
+ return {groups:r.groups||0,party:r.party||0,tv:!!r.tv?.ws,analog:true,code:r.code,url:base(),online:!!publicURL,id:r.id,phase:r.phase,players:r.seats.map(s=>({name:s.name,avatar:s.avatar,prepared:!!s.prepared,bot:s.bot,online:!!s.ws})),ready:r.party?sesiones.ready(r.party,r.seats.length):enough(r)}
 }
 function director(r){
  // El anfitrión móvil conserva sus permisos aunque se intercambien asientos.
